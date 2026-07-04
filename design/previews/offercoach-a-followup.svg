@@ -1,0 +1,53 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#F6F8F4"/>
+  <rect x="24" y="20" width="1552" height="1060" rx="20" fill="#FBFCF8" stroke="#D9E0D2"/>
+  <rect x="24" y="20" width="1552" height="72" rx="20" fill="#F8FAF5"/>
+  <line x1="24" y1="92" x2="1576" y2="92" stroke="#D9E0D2"/>
+  <text x="68" y="63" fill="#163A2D" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">OfferCoach</text>
+  <text x="1352" y="61" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">项目追问 / 压力模式</text>
+
+  <rect x="44" y="112" width="254" height="948" fill="#F8FAF5"/>
+  <line x1="298" y1="112" x2="298" y2="1060" stroke="#D9E0D2"/>
+  <text x="68" y="158" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">追问链</text>
+  <text x="68" y="220" fill="#142A20" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">项目压力面</text>
+  <text x="68" y="258" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">围绕一个点连续深挖</text>
+  <line x1="56" y1="292" x2="276" y2="292" stroke="#D9E0D2"/>
+  <text x="68" y="344" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">01 Redis 为什么要上</text>
+  <text x="68" y="384" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">02 挂了怎么办</text>
+  <text x="68" y="424" fill="#142A20" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">03 为什么不用本地缓存</text>
+  <text x="68" y="464" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">04 如何防止击穿</text>
+  <text x="68" y="504" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">05 数据一致性</text>
+
+  <text x="326" y="162" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">追问与压力面</text>
+  <text x="326" y="236" fill="#142A20" font-size="60" font-family="Georgia, PingFang SC, serif" font-weight="700">继续追问，不让回答停在表面</text>
+  <text x="326" y="282" fill="#6B7B73" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif">这一页要明显区别于普通聊天页，更像真实面试官盯住一个点一直问。</text>
+
+  <rect x="326" y="336" width="856" height="470" rx="18" fill="#FCFDFB" stroke="#D9E0D2"/>
+  <text x="362" y="388" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">上一轮你的回答摘要</text>
+  <text x="362" y="430" fill="#23372E" font-size="23" font-family="PingFang SC, Microsoft YaHei, sans-serif">你说使用 Redis 是为了减轻数据库压力，并给出了接口响应时间下降的数据。</text>
+  <line x1="362" y1="462" x2="1146" y2="462" stroke="#E6EADF"/>
+  <text x="362" y="516" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">当前追问</text>
+  <text x="362" y="560" fill="#142A20" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">那为什么不用 JVM 本地缓存？</text>
+  <text x="362" y="600" fill="#142A20" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">多实例部署下，你怎么保证缓存数据一致？</text>
+  <line x1="362" y1="636" x2="1146" y2="636" stroke="#E6EADF"/>
+  <text x="362" y="690" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">作答输入</text>
+  <text x="362" y="736" fill="#809184" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">建议先回答：部署形态差异 → 一致性问题 → 最终取舍</text>
+
+  <rect x="326" y="832" width="856" height="182" rx="18" fill="#FBFCF8" stroke="#D9E0D2"/>
+  <text x="362" y="882" fill="#809184" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">输入区</text>
+  <rect x="900" y="946" width="112" height="42" rx="12" fill="#EEF3EA" stroke="#D3DDCF"/>
+  <text x="932" y="973" fill="#1B3E2F" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">语音</text>
+  <rect x="1028" y="946" width="126" height="42" rx="12" fill="#1E7A53"/>
+  <text x="1060" y="973" fill="white" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">继续答</text>
+
+  <rect x="1210" y="336" width="328" height="678" rx="18" fill="#F8FAF5" stroke="#D9E0D2"/>
+  <text x="1238" y="386" fill="#142A20" font-size="26" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">压力值</text>
+  <text x="1238" y="434" fill="#245C43" font-size="40" font-family="Georgia, PingFang SC, serif" font-weight="700">7 / 10</text>
+  <text x="1238" y="474" fill="#6B7B73" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">问题更尖锐，容错更低</text>
+  <line x1="1238" y1="504" x2="1506" y2="504" stroke="#D9E0D2"/>
+  <text x="1238" y="554" fill="#142A20" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">高分回答结构</text>
+  <text x="1238" y="596" fill="#23372E" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">1. 先说结论</text>
+  <text x="1238" y="628" fill="#23372E" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">2. 说单机缓存局限</text>
+  <text x="1238" y="660" fill="#23372E" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">3. 说明多实例一致性</text>
+  <text x="1238" y="692" fill="#23372E" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">4. 解释技术取舍</text>
+</svg>

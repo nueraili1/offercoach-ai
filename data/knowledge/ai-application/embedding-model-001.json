@@ -1,0 +1,33 @@
+{
+  "id": "ai-application-embedding-model-001",
+  "title": "Embedding 模型选型与优化",
+  "direction": "ai-application",
+  "topic": "RAG",
+  "tags": ["Embedding", "RAG", "大模型应用"],
+  "keywords": ["embedding", "向量", "bge", "m3e", "text-embedding", "模型选型", "微调", "向量维度"],
+  "summary": "RAG 系统的基石,要能讲清 Embedding 模型选型(中英文/维度/效果)、微调和常见陷阱。",
+  "keyPoints": [
+    "Embedding 模型作用:把文本映射成向量,用于检索",
+    "选型维度:语言(中/英/多) / 维度(768/1024/1536) / 效果(MTEB 排名)",
+    "中文常用:BGE / M3E / text2vec,英文常用:text-embedding-ada-002",
+    "维度权衡:高维度表达强但存储/计算成本高",
+    "微调:用业务数据微调 Embedding,提升垂直领域效果",
+    "指令化 Embedding:BGE 支持指令(如'为这个句子生成向量用于检索')",
+    "评测:MTEB 排行榜 / 自建评测集",
+    "陷阱:不同模型向量空间不同,不能混用;向量需归一化"
+  ],
+  "commonPitfalls": [
+    "无脑用 ada-002,讲不清为什么不用开源中文模型",
+    "讲不清维度选择的权衡",
+    "不同模型的向量混用,相似度计算无意义",
+    "向量没归一化,余弦相似度计算错误"
+  ],
+  "interviewQuestions": [
+    "Embedding 模型怎么选?有哪些维度?",
+    "BGE 和 ada-002 有什么区别?",
+    "向量维度高低有什么权衡?",
+    "Embedding 模型什么时候需要微调?"
+  ],
+  "difficulty": "common",
+  "sourceType": "curated"
+}

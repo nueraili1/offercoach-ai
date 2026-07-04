@@ -1,0 +1,33 @@
+{
+  "id": "frontend-state-management-001",
+  "title": "前端状态管理:Redux / Zustand / Context",
+  "direction": "frontend",
+  "topic": "状态管理",
+  "tags": ["状态管理", "Redux", "Zustand", "Context"],
+  "keywords": ["状态管理", "redux", "zustand", "context", "redux toolkit", "状态", "flux"],
+  "summary": "前端架构考察点,要能对比 Redux/Zustand/Context 的设计思路、适用场景和性能差异。",
+  "keyPoints": [
+    "Redux:单一 store + action + reducer,单向数据流,可预测",
+    "Redux Toolkit:createSlice / configureStore,官方推荐,减少样板代码",
+    "Zustand:轻量,基于 Hook,无需 Provider,选择性订阅",
+    "Context:React 内置,跨层传递,但 context 变化会触发所有消费者重渲染",
+    "Redux 适用:大型应用 / 状态复杂 / 需要时间旅行调试",
+    "Zustand 适用:中小型应用 / 性能敏感 / 不想要样板代码",
+    "Context 适用:低频变化的全局状态(theme/user),不适合高频更新",
+    "性能对比:Redux/Zustand 订阅特定字段,Context 全量重渲染"
+  ],
+  "commonPitfalls": [
+    "无脑用 Redux,讲不清为什么不用 Zustand",
+    "Context 当全局 store 用,导致全树重渲染",
+    "讲不清 Redux 的单向数据流",
+    "不知道 Redux Toolkit 是官方推荐"
+  ],
+  "interviewQuestions": [
+    "Redux 的单向数据流是怎么走的?",
+    "Redux 和 Zustand 有什么区别?各自适用什么场景?",
+    "Context 适合做全局状态管理吗?为什么?",
+    "什么情况下用 Redux Toolkit?"
+  ],
+  "difficulty": "common",
+  "sourceType": "curated"
+}

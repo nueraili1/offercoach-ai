@@ -1,0 +1,37 @@
+{
+  "id": "frontend-request-state-003",
+  "title": "请求状态管理、并发请求、重复请求处理",
+  "direction": "frontend",
+  "topic": "请求管理",
+  "tags": ["请求管理", "并发", "状态", "前端工程"],
+  "keywords": ["请求状态", "并发请求", "重复请求", "promise.all", "promise.race", "防抖", "节流", "取消请求", "abortcontroller", "loading"],
+  "summary": "前端面试考点,重点考察请求状态管理、并发控制、重复请求处理。能讲清'快速点击按钮怎么不发多次请求'比会用 axios 更重要。",
+  "keyPoints": [
+    "请求状态管理:loading / success / error 三态,配合 UI 反馈(按钮 disabled / loading icon / 错误提示)",
+    "并发请求:Promise.all(全成功才成功) / Promise.allSettled(全完成不论成败) / Promise.race(最快的)",
+    "重复请求处理:用 in-flight Map 记录进行中的请求,相同 key 的请求复用同一个 Promise",
+    "取消请求:AbortController(现代标准) / axios CancelToken(已废弃),用于路由切换/组件卸载时取消",
+    "防抖 vs 节流:防抖(最后一次触发才执行,适合搜索框) / 节流(固定频率执行,适合滚动/resize)",
+    "请求竞态:后发先至问题(请求 A 比 B 先发但后返回),用请求 ID 或 AbortController 取消旧请求",
+    "重试策略:指数退避(1s/2s/4s) + 最大重试次数,避免雪崩;只重试幂等请求(GET/PUT)",
+    "错误处理:网络错误重试,4xx 不重试,5xx 根据业务决定"
+  ],
+  "commonPitfalls": [
+    "loading 状态管理混乱,有 loading=true 但没 loading=false 的分支",
+    "按钮没 disabled,用户连点导致重复提交/重复请求",
+    "Promise.all 一个失败全部失败,没考虑部分成功的场景",
+    "路由切换不取消请求,旧请求回来 setState 报警告(组件已卸载)",
+    "竞态问题没处理,快速切换 tab 时数据错乱",
+    "重试策略粗暴(固定间隔无限重试),把服务端打挂"
+  ],
+  "interviewQuestions": [
+    "你怎么管理请求的 loading 状态?",
+    "用户快速点击按钮,怎么避免重复请求?",
+    "Promise.all 和 Promise.allSettled 有什么区别?",
+    "路由切换时怎么取消未完成的请求?",
+    "什么是请求竞态?你怎么处理?",
+    "请求失败了你会重试吗?重试策略怎么设计?"
+  ],
+  "difficulty": "common",
+  "sourceType": "curated"
+}

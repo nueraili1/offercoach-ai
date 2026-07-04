@@ -1,0 +1,33 @@
+{
+  "id": "frontend-react-hooks-001",
+  "title": "React Hooks 原理与闭包陷阱",
+  "direction": "frontend",
+  "topic": "React",
+  "tags": ["React", "Hooks", "原理"],
+  "keywords": ["react", "hooks", "useeffect", "useState", "闭包", "useRef", "依赖", "闭包陷阱"],
+  "summary": "React 函数式编程核心,要能讲清常用 Hooks 的原理、useEffect 依赖陷阱、闭包陷阱和解决方案。",
+  "keyPoints": [
+    "Hooks 设计动机:逻辑复用(替代 HOC)/ 状态逻辑扁平化",
+    "useState:返回 [state, setState],setState 触发重渲染",
+    "useState 函数式更新:setState(prev => prev + 1) 避免闭包旧值",
+    "useEffect:副作用,依赖数组变化时执行,return 清理",
+    "useEffect 空依赖 [] 只在 mount 执行一次",
+    "闭包陷阱:useEffect 捕获了渲染时的 state,后续 state 更新但 effect 用的还是旧值",
+    "解决闭包陷阱:用 useRef 保存最新值 / 函数式更新 / 把 state 放依赖里",
+    "useRef:跨渲染保持引用,修改不触发重渲染"
+  ],
+  "commonPitfalls": [
+    "useEffect 依赖数组漏写,导致闭包陷阱",
+    "讲不清 useState 的函数式更新为什么能避免旧值",
+    "不知道 useRef 可以解决闭包陷阱",
+    "useEffect 不写依赖数组,每次都执行"
+  ],
+  "interviewQuestions": [
+    "React Hooks 解决了什么问题?",
+    "useEffect 的依赖数组不写会怎样?",
+    "什么是闭包陷阱?怎么解决?",
+    "useRef 和 useState 有什么区别?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

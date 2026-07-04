@@ -1,0 +1,37 @@
+{
+  "id": "backend-auth-session-003",
+  "title": "登录态、Session、JWT、刷新机制",
+  "direction": "backend",
+  "topic": "鉴权",
+  "tags": ["鉴权", "Session", "JWT", "登录态"],
+  "keywords": ["登录态", "session", "jwt", "token", "refresh token", "access token", "续期", "sso", "oauth", "cookie"],
+  "summary": "后端面试高频考点,重点考察 Session vs JWT 选型、Token 刷新机制、SSO 单点登录原理。能讲清'为什么 JWT 不能放 localStorage'比背定义更重要。",
+  "keyPoints": [
+    "Session:服务端存储登录态,返回 sessionId 给客户端(Cookie),服务端可主动失效",
+    "JWT:无状态,Header+Payload+Signature 三段,服务端不存,签名防篡改",
+    "JWT 优缺点:无状态易扩展 vs 无法主动失效(需配合黑名单)、Payload 不要放敏感信息",
+    "Access Token + Refresh Token:Access 短期(15min-2h),Refresh 长期(7-30天),Access 过期用 Refresh 换新",
+    "刷新流程:Access 过期→前端用 Refresh 调刷新接口→返回新 Access(可选轮换 Refresh)",
+    "为什么需要 Refresh Token:Access 不能太长(被盗风险大),但又不能让用户频繁登录",
+    "SSO 单点登录:登录中心发 Ticket,各子系统用 Ticket 验证,实现一次登录多系统通用",
+    "JWT 存储位置:HttpOnly Cookie(防 XSS 窃取)优于 localStorage,但要做 CSRF 防护"
+  ],
+  "commonPitfalls": [
+    "把 JWT 放 localStorage,被 XSS 偷走还不知道",
+    "Access Token 设一周那么长,Refresh Token 形同虚设",
+    "JWT Payload 放密码/手机号,Base64 解码就泄露",
+    "讲不清 JWT 为什么不能主动失效,只说'可以加黑名单'但讲不出黑名单怎么存",
+    "Refresh Token 不轮换,一旦泄露永久有效",
+    "Session 和 JWT 混用,登录态来源不清"
+  ],
+  "interviewQuestions": [
+    "Session 和 JWT 有什么区别?你会怎么选?",
+    "JWT 的三段分别是什么?Signature 怎么生成的?",
+    "为什么需要 Refresh Token?直接用 Access Token 长一点不行吗?",
+    "JWT 放 Cookie 还是 localStorage?为什么?",
+    "JWT 怎么实现主动失效?",
+    "SSO 单点登录是怎么实现的?讲讲流程"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

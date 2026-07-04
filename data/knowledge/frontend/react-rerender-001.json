@@ -1,0 +1,33 @@
+{
+  "id": "frontend-react-rerender-001",
+  "title": "React 重渲染排查与性能优化",
+  "direction": "frontend",
+  "topic": "性能优化",
+  "tags": ["React", "性能优化", "渲染"],
+  "keywords": ["react", "重渲染", "memo", "usememo", "usecallback", "性能", "渲染优化", "虚拟dom"],
+  "summary": "前端面试高频,要能讲清 React 触发重渲染的条件、memo/useMemo/useCallback 的使用场景和误用陷阱。",
+  "keyPoints": [
+    "React 触发重渲染的三种情况:state 变化 / 父组件重渲染 / context 变化",
+    "props 引用变化会触发子组件重渲染(即使值相同)",
+    "memo:对组件做浅比较,props 不变则跳过渲染",
+    "useMemo:缓存计算结果,依赖不变则返回同一引用",
+    "useCallback:缓存函数引用,依赖不变则返回同一引用",
+    "误用陷阱:useMemo/useCallback 本身有成本,不是越多越好",
+    "React.memo 配合 useCallback 才有意义,否则父组件每次新函数引用都触发子组件渲染",
+    "React 18 并发渲染:useTransition / useDeferredValue 处理重渲染优先级"
+  ],
+  "commonPitfalls": [
+    "无脑用 useMemo/useCallback,讲不清什么时候该用",
+    "memo 配了但 props 传了内联函数,等于没配",
+    "讲不清 React 重渲染的触发条件",
+    "不知道 React 18 的并发渲染能力"
+  ],
+  "interviewQuestions": [
+    "React 什么时候会触发重渲染?",
+    "useMemo 和 useCallback 什么时候用?有什么陷阱?",
+    "React.memo 配了为什么子组件还是重渲染?",
+    "React 18 的并发渲染解决什么问题?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "testdev-automation-framework-001",
+  "title": "自动化测试框架:Pytest / Selenium / Playwright",
+  "direction": "testdev",
+  "topic": "自动化",
+  "tags": ["自动化", "工程化", "框架"],
+  "keywords": ["自动化", "selenium", "playwright", "pytest", "unittest", "框架", "page object", "数据驱动"],
+  "summary": "自动化是测开考察点,要能讲清主流框架(Pytest/Selenium/Playwright)的选型、Page Object 模式和数据驱动。",
+  "keyPoints": [
+    "Pytest:Python 主流,fixture / 参数化 / 插件丰富",
+    "Unittest:Python 内置,类继承风格,较重",
+    "Selenium:浏览器自动化,支持多浏览器,基于 WebDriver",
+    "Playwright:微软出品,现代 API,自动等待,跨浏览器",
+    "Playwright vs Selenium:Playwright 更快更稳,API 更现代",
+    "Page Object 模式:把页面元素和操作封装,降低维护成本",
+    "数据驱动:测试数据与用例分离,参数化执行",
+    "CI 集成:Jenkins / GitHub Actions 定时跑,失败通知"
+  ],
+  "commonPitfalls": [
+    "只会用 Selenium,讲不清和 Playwright 的区别",
+    "不用 Page Object,用例维护成本高",
+    "测试数据和用例耦合,改数据要改代码",
+    "讲不清 fixture 的作用域"
+  ],
+  "interviewQuestions": [
+    "Pytest 和 Unittest 有什么区别?",
+    "Playwright 和 Selenium 怎么选?",
+    "Page Object 模式解决什么问题?",
+    "自动化测试怎么做数据驱动?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

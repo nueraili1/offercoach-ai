@@ -1,0 +1,33 @@
+{
+  "id": "backend-message-queue-001",
+  "title": "消息队列:削峰、解耦、异步",
+  "direction": "backend",
+  "topic": "中间件",
+  "tags": ["消息队列", "Kafka", "RocketMQ", "中间件", "异步"],
+  "keywords": ["消息队列", "kafka", "rocketmq", "rabbitmq", "削峰", "解耦", "异步", "重复消费", "消息丢失"],
+  "summary": "消息队列三大作用(削峰/解耦/异步)和三大问题(丢失/重复/顺序),要能讲清 Kafka/RocketMQ 的实现差异和落地场景。",
+  "keyPoints": [
+    "三大作用:削峰填谷(流量整形) / 服务解耦 / 异步处理",
+    "消息丢失:生产端(confirm) / MQ 持久化 / 消费端(手动 ack)",
+    "消息重复:网络重传导致,消费端需幂等(唯一键 / 状态机)",
+    "消息顺序:同 key 进同分区,Kafka 分区有序,RocketMQ 支持顺序消息",
+    "Kafka:高吞吐,日志场景,拉模式,分区+副本",
+    "RocketMQ:事务消息,顺序消息,推拉结合,电商场景常用",
+    "消费模式:集群消费(每条消费一次) / 广播消费(每条消费多次)",
+    "典型场景:订单异步处理 / 日志收集 / 削峰填谷"
+  ],
+  "commonPitfalls": [
+    "只会说'用 Kafka',讲不清为什么选 Kafka 不选 RocketMQ",
+    "讲不清消息丢失的三个环节(生产/MQ/消费)",
+    "不知道消费端幂等怎么做",
+    "讲不清 Kafka 分区有序的前提(同 key 同分区)"
+  ],
+  "interviewQuestions": [
+    "消息队列能解决什么问题?举三个场景。",
+    "消息丢失怎么避免?分环节讲。",
+    "消费端怎么保证幂等?",
+    "Kafka 和 RocketMQ 有什么区别?各自适用什么场景?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

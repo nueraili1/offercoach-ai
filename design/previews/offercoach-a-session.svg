@@ -1,0 +1,59 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#F6F8F4"/>
+  <rect x="24" y="20" width="1552" height="1060" rx="20" fill="#FBFCF8" stroke="#D9E0D2"/>
+  <rect x="24" y="20" width="1552" height="72" rx="20" fill="#F8FAF5"/>
+  <line x1="24" y1="92" x2="1576" y2="92" stroke="#D9E0D2"/>
+  <text x="68" y="63" fill="#163A2D" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">OfferCoach</text>
+  <text x="1296" y="61" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">综合面试 / 第 3 题 / 08:42</text>
+
+  <rect x="44" y="112" width="220" height="948" fill="#F8FAF5"/>
+  <line x1="264" y1="112" x2="264" y2="1060" stroke="#D9E0D2"/>
+  <text x="68" y="160" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">会话信息</text>
+  <text x="68" y="224" fill="#142A20" font-size="32" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">综合面试</text>
+  <text x="68" y="264" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">当前流程：项目追问</text>
+  <line x1="56" y1="296" x2="236" y2="296" stroke="#D9E0D2"/>
+  <text x="68" y="346" fill="#142A20" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">进度</text>
+  <text x="68" y="386" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">1 自我介绍</text>
+  <text x="68" y="420" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">2 项目概述</text>
+  <text x="68" y="454" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">3 项目追问</text>
+  <text x="68" y="488" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">4 基础题</text>
+  <text x="68" y="522" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">5 反问</text>
+
+  <text x="292" y="162" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">真实面试对话</text>
+  <rect x="292" y="188" width="904" height="720" rx="18" fill="#FCFDFB" stroke="#D9E0D2"/>
+  <text x="330" y="240" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">面试官</text>
+  <text x="330" y="284" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">你刚才提到项目里用到了 Redis。</text>
+  <text x="330" y="322" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">那你具体说一下为什么要引入 Redis，解决了什么问题？</text>
+  <line x1="330" y1="352" x2="1158" y2="352" stroke="#E6EADF"/>
+
+  <text x="330" y="404" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">你的回答</text>
+  <text x="330" y="446" fill="#23372E" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif">我们当时主要是为了减轻数据库压力，因为热点数据访问比较频繁，</text>
+  <text x="330" y="482" fill="#23372E" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif">直接查 MySQL 延迟会比较高，所以把用户详情和商品信息放进 Redis。</text>
+  <text x="330" y="518" fill="#23372E" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif">上线后接口平均响应时间从 280ms 降到了 90ms 左右。</text>
+  <line x1="330" y1="548" x2="1158" y2="548" stroke="#E6EADF"/>
+
+  <text x="330" y="602" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">继续追问</text>
+  <text x="330" y="642" fill="#142A20" font-size="26" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">如果 Redis 挂了，会不会把流量重新打到数据库？</text>
+  <text x="330" y="676" fill="#142A20" font-size="26" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">你们有没有做降级或者限流？</text>
+
+  <rect x="292" y="928" width="904" height="104" rx="18" fill="#FBFCF8" stroke="#D9E0D2"/>
+  <text x="330" y="972" fill="#809184" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">输入你的回答，支持文字作答，语音入口后续接入</text>
+  <rect x="918" y="950" width="116" height="44" rx="12" fill="#EEF3EA" stroke="#D3DDCF"/>
+  <text x="954" y="978" fill="#1B3E2F" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">语音</text>
+  <rect x="1050" y="950" width="120" height="44" rx="12" fill="#1E7A53"/>
+  <text x="1082" y="978" fill="white" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">提交</text>
+
+  <rect x="1218" y="188" width="320" height="844" rx="18" fill="#F8FAF5" stroke="#D9E0D2"/>
+  <text x="1246" y="238" fill="#142A20" font-size="26" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">本题辅助</text>
+  <text x="1246" y="286" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">考察点</text>
+  <text x="1246" y="320" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">缓存引入动机 / 指标量化 / 异常预案</text>
+  <line x1="1246" y1="346" x2="1506" y2="346" stroke="#D9E0D2"/>
+  <text x="1246" y="396" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">回答建议</text>
+  <text x="1246" y="432" fill="#23372E" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">先说业务问题，再说技术方案，最后补数据结果和兜底设计。</text>
+  <line x1="1246" y1="472" x2="1506" y2="472" stroke="#D9E0D2"/>
+  <text x="1246" y="522" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">操作</text>
+  <rect x="1246" y="548" width="112" height="42" rx="12" fill="#EEF3EA" stroke="#D3DDCF"/>
+  <text x="1274" y="575" fill="#1B3E2F" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">下一题</text>
+  <rect x="1372" y="548" width="132" height="42" rx="12" fill="#1E7A53"/>
+  <text x="1390" y="575" fill="white" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">生成复盘</text>
+</svg>

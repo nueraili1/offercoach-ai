@@ -1,0 +1,33 @@
+{
+  "id": "backend-distributed-lock-001",
+  "title": "分布式锁实现与对比",
+  "direction": "backend",
+  "topic": "分布式",
+  "tags": ["分布式", "锁", "Redis", "ZooKeeper", "并发"],
+  "keywords": ["分布式锁", "redis", "zookeeper", "redlock", "setnx", "锁续约", "互斥"],
+  "summary": "分布式场景下保证互斥的核心机制,要能对比 Redis / ZooKeeper / 数据库三种实现方案的优缺点和适用场景。",
+  "keyPoints": [
+    "分布式锁核心要求:互斥性 / 可重入 / 防死锁 / 高可用",
+    "Redis 实现:SET key value NX PX(原子加锁 + 过期)",
+    "Redis 锁续约:看门狗机制(Redisson),定期延长过期时间",
+    "RedLock 算法:多个 Redis 节点投票,避免单点故障",
+    "ZooKeeper 实现:临时顺序节点 + watch,天然支持可重入和锁释放",
+    "数据库实现:唯一索引 / for update,简单但性能差",
+    "Redis vs ZK:Redis 性能高但强一致性弱,ZK 强一致但性能低",
+    "典型场景:秒杀库存扣减 / 定时任务防重复执行 / 分布式限流"
+  ],
+  "commonPitfalls": [
+    "只会 SETNX,讲不清为什么要加 PX(防死锁)",
+    "不知道锁续约(业务执行超过过期时间,锁被别人抢走)",
+    "讲不清 RedLock 解决什么问题(单点 Redis 主从切换丢锁)",
+    "不会对比 Redis 和 ZK 实现的优劣"
+  ],
+  "interviewQuestions": [
+    "Redis 分布式锁怎么实现?为什么要加过期时间?",
+    "业务执行时间超过锁过期时间怎么办?",
+    "RedLock 算法解决什么问题?",
+    "Redis 锁和 ZooKeeper 锁有什么区别?各自适用什么场景?"
+  ],
+  "difficulty": "advanced",
+  "sourceType": "curated"
+}

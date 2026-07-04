@@ -1,0 +1,37 @@
+{
+  "id": "backend-thread-pool-002",
+  "title": "线程池参数与常见事故",
+  "direction": "backend",
+  "topic": "并发",
+  "tags": ["线程池", "Java 并发", "JUC", "调优"],
+  "keywords": ["线程池", "threadpool", "corepoolsize", "maxpoolsize", "队列", "拒绝策略", "executor", "线程复用", "oom", "饱和"],
+  "summary": "Java 后端面试高频考点,重点考察线程池七大参数、拒绝策略、参数调优依据和线上事故排查。能讲清'为什么不能用 Executors.newFixedThreadPool'比会背参数更重要。",
+  "keyPoints": [
+    "七大参数:corePoolSize / maximumPoolSize / keepAliveTime / workQueue / threadFactory / handler / unit",
+    "任务提交流程:核心线程满 → 进队列 → 队列满 → 开到最大线程 → 触发拒绝策略",
+    "四种拒绝策略:AbortPolicy(抛异常默认) / CallerRunsPolicy(调用方执行) / DiscardPolicy(丢弃) / DiscardOldestPolicy(丢最旧)",
+    "Executors.newFixedThreadPool 用 LinkedBlockingQueue(无界),任务堆积导致 OOM,生产禁用",
+    "Executors.newCachedThreadPool 最大线程 Integer.MAX_VALUE,创建大量线程导致 OOM,生产禁用",
+    "参数调优依据:CPU 密集型 → 核数+1;IO 密集型 → 核数 × 2 或 核数 / (1 - 阻塞系数)",
+    "队列选择:ArrayBlockingQueue(有界) / LinkedBlockingQueue(默认无界,慎用) / SynchronousQueue(直接交接)",
+    "线程池监控:getActiveCount / getQueue().size() / getCompletedTaskCount(),建议接入监控告警"
+  ],
+  "commonPitfalls": [
+    "只会背七大参数,讲不清任务提交流程(核心→队列→最大→拒绝)",
+    "Executors 四个工厂方法直接用,不知道阿里规约为什么禁用",
+    "拒绝策略选 AbortPolicy 但没想清楚上层调用方怎么处理异常,导致任务丢失",
+    "IO 密集型线程数拍脑袋定,不会用 阻塞系数 公式",
+    "队列无界 + 拒绝策略永远不触发,以为很安全其实埋了 OOM 雷",
+    "线程池没有命名,出问题排查时 jstack 看不出是哪个业务的线程"
+  ],
+  "interviewQuestions": [
+    "ThreadPoolExecutor 的七大参数是什么?任务提交流程是怎样的?",
+    "为什么阿里规约禁止用 Executors 创建线程池?",
+    "CPU 密集型和 IO 密集型任务,线程数怎么设置?为什么?",
+    "四种拒绝策略分别是什么?你会怎么选?",
+    "线上发现线程池队列堆积,你怎么排查和应急处理?",
+    "线程池的线程是怎么复用的?讲讲 Worker 的 runWorker 流程"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

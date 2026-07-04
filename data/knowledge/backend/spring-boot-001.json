@@ -1,0 +1,33 @@
+{
+  "id": "backend-spring-boot-001",
+  "title": "Spring Boot 自动配置原理",
+  "direction": "backend",
+  "topic": "框架",
+  "tags": ["Spring Boot", "Java", "框架"],
+  "keywords": ["spring", "spring boot", "自动配置", "ioc", "aop", "bean", "注解", "starter"],
+  "summary": "Java 后端框架核心,要能讲清 Spring Boot 的自动配置原理、IOC/AOP 的实现机制,以及 Starter 的设计思路。",
+  "keyPoints": [
+    "Spring Boot 自动配置:@SpringBootApplication 含 @EnableAutoConfiguration",
+    "EnableAutoConfiguration 通过 SPI 加载 META-INF/spring.factories",
+    "自动配置类用 @Conditional 系列注解按条件生效",
+    "IOC:控制反转,对象创建交给容器,通过 DI(依赖注入)使用",
+    "AOP:面向切面,JDK 动态代理(接口) / CGLIB(类)",
+    "Bean 生命周期:实例化 → 属性注入 → 初始化 → 使用 → 销毁",
+    "Starter 设计:约定大于配置,引入 starter 自动配置相关 Bean",
+    "常用注解:@Component / @Service / @Configuration / @Bean / @Autowired"
+  ],
+  "commonPitfalls": [
+    "只会用 Spring Boot,讲不清自动配置原理",
+    "分不清 IOC 和 DI(IOC 是思想,DI 是实现)",
+    "讲不清 AOP 用 JDK 代理还是 CGLIB(接口用 JDK,类用 CGLIB)",
+    "不知道 @Conditional 系列注解决定配置类是否生效"
+  ],
+  "interviewQuestions": [
+    "Spring Boot 的自动配置是怎么实现的?",
+    "IOC 和 DI 是什么关系?",
+    "AOP 用的是 JDK 动态代理还是 CGLIB?什么时候用哪个?",
+    "Spring Bean 的生命周期讲一下。"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

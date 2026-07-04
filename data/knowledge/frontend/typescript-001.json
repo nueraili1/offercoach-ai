@@ -1,0 +1,33 @@
+{
+  "id": "frontend-typescript-001",
+  "title": "TypeScript 类型系统与高级用法",
+  "direction": "frontend",
+  "topic": "TypeScript",
+  "tags": ["TypeScript", "类型系统", "泛型"],
+  "keywords": ["typescript", "ts", "泛型", "类型守卫", "类型推断", "utility types", "映射类型", "条件类型"],
+  "summary": "TypeScript 进阶,要能讲清类型系统的核心概念、泛型、类型守卫和常用 Utility Types。",
+  "keyPoints": [
+    "类型 vs 接口:type 更灵活(联合/交叉/条件),interface 可声明合并",
+    "泛型:<T> 占位类型,调用时确定,实现复用",
+    "类型守卫:typeof / instanceof / in / 自定义谓词(is)收窄类型",
+    "联合类型(|) vs 交叉类型(&):联合是或,交叉是且",
+    "Utility Types:Partial<T> / Required<T> / Pick<T,K> / Omit<T,K> / Record<K,V>",
+    "映射类型:{ [K in keyof T]: ... }",
+    "条件类型:T extends U ? X : Y",
+    "类型推断:let x = 1 推断为 number,函数返回值自动推断"
+  ],
+  "commonPitfalls": [
+    "分不清 type 和 interface 的区别",
+    "讲不清类型守卫怎么收窄类型",
+    "不会用 Utility Types,手写一堆类型",
+    "联合类型和交叉类型搞混"
+  ],
+  "interviewQuestions": [
+    "type 和 interface 有什么区别?",
+    "什么是类型守卫?有哪些方式?",
+    "Partial<T> 是怎么实现的?(映射类型)",
+    "联合类型和交叉类型有什么区别?"
+  ],
+  "difficulty": "common",
+  "sourceType": "curated"
+}

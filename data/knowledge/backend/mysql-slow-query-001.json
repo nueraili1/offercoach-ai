@@ -1,0 +1,35 @@
+{
+  "id": "backend-mysql-slow-query-001",
+  "title": "MySQL 慢查询排查与索引优化",
+  "direction": "backend",
+  "topic": "数据库",
+  "tags": ["MySQL", "数据库", "性能优化", "索引"],
+  "keywords": ["mysql", "慢查询", "索引", "执行计划", "explain", "b+树", "覆盖索引", "联合索引"],
+  "summary": "数据库优化是后端必考,要能讲清慢查询日志 → 执行计划 → 索引优化的完整排查链路,并理解 B+ 树和联合索引最左前缀原则。",
+  "keyPoints": [
+    "慢查询日志开启和分析(mysqldumpslow / pt-query-digest)",
+    "EXPLAIN 执行计划关键字段:type / key / rows / Extra",
+    "type 字段级别:const > eq_ref > ref > range > index > ALL",
+    "Extra 字段:Using index(覆盖索引) / Using filesort / Using temporary",
+    "B+ 树结构:非叶子节点不存数据,叶子节点链表连接,适合范围查询",
+    "联合索引最左前缀原则:索引 (a,b,c) 能命中 a / a,b / a,b,c,不能命中 b,c",
+    "覆盖索引:查询字段都在索引里,不需要回表",
+    "索引失效场景:函数操作 / 隐式类型转换 / LIKE 左模糊 / OR 连接非索引列"
+  ],
+  "commonPitfalls": [
+    "只会说'加索引',讲不清为什么 B+ 树适合做索引",
+    "看 EXPLAIN 只看 key 字段,忽略 type 和 rows",
+    "讲不清覆盖索引为什么快(少一次回表)",
+    "联合索引的最左前缀原则讲反了",
+    "不知道索引失效的常见场景"
+  ],
+  "interviewQuestions": [
+    "MySQL 慢查询怎么排查?讲讲完整链路。",
+    "EXPLAIN 的 type 字段有哪些级别?",
+    "为什么 MySQL 用 B+ 树而不是 B 树或哈希?",
+    "联合索引 (a,b,c),where b=1 能命中吗?为什么?",
+    "索引在什么情况下会失效?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

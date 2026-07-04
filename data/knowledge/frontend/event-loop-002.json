@@ -1,0 +1,37 @@
+{
+  "id": "frontend-event-loop-002",
+  "title": "Event Loop、宏任务、微任务",
+  "direction": "frontend",
+  "topic": "JavaScript 运行机制",
+  "tags": ["Event Loop", "异步", "Promise", "浏览器"],
+  "keywords": ["event loop", "事件循环", "宏任务", "微任务", "promise", "settimeout", "requestanimationframe", "任务队列", "执行栈", "async"],
+  "summary": "前端面试高频考点,重点考察 Event Loop 模型、宏任务/微任务执行顺序、async/await 转换原理。能准确预测代码输出顺序比会背概念更重要。",
+  "keyPoints": [
+    "Event Loop 模型:调用栈 → 微任务队列 → 渲染 → 宏任务队列 → 回到调用栈",
+    "微任务:Promise.then/catch/finally、queueMicrotask、MutationObserver、process.nextTick(Node)",
+    "宏任务:setTimeout / setInterval / I/O / UI 事件 / postMessage / setImmediate(Node)",
+    "执行顺序:同步代码 → 本次微任务全部清空 → 一个宏任务 → 下次微任务全部清空",
+    "async 函数返回 Promise,await 后面的代码等价于 .then 回调(微任务)",
+    "Node.js 的 Event Loop 分 6 个阶段:timers / pending / idle/prepare / poll / check / close callbacks",
+    "requestAnimationFrame 在渲染前执行,属于独立的回调队列,不在宏/微任务里",
+    "Promise 构造函数里的代码是同步执行的,.then 才是微任务"
+  ],
+  "commonPitfalls": [
+    "把 Promise.then 和 setTimeout 当成同一类任务,预测顺序全错",
+    "async/await 写出来分不清哪行是同步、哪行进微任务",
+    "以为微任务永远比宏任务先执行,忽略了'本轮微任务'的边界",
+    "Node.js 的 process.nextTick 优先级比 Promise 还高,经常答错",
+    "题目里嵌套 Promise 时漏算层级,顺序判断错",
+    "以为 await 会阻塞整个函数,讲不清它只是把后续代码挂到 then"
+  ],
+  "interviewQuestions": [
+    "讲讲浏览器的 Event Loop 模型,宏任务和微任务有什么区别?",
+    "Promise.then 和 setTimeout 谁先执行?为什么?",
+    "async/await 经过编译后会变成什么样?await 后面的代码属于什么任务?",
+    "Node.js 的 Event Loop 和浏览器有什么不同?",
+    "下面这段代码的输出顺序是什么?(给一段混合 Promise + setTimeout 的代码)",
+    "requestAnimationFrame 在 Event Loop 的哪个阶段执行?为什么动画要用它?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

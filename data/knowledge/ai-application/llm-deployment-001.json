@@ -1,0 +1,33 @@
+{
+  "id": "ai-application-llm-deployment-001",
+  "title": "大模型部署与推理优化",
+  "direction": "ai-application",
+  "topic": "工程化",
+  "tags": ["大模型", "部署", "推理优化"],
+  "keywords": ["大模型", "部署", "推理", "vllm", "量化", "kv cache", "batch", "吞吐", "延迟"],
+  "summary": "大模型工程化核心,要能讲清推理优化手段(KV Cache / 量化 / 批处理)和部署方案(vLLM / TGI)。",
+  "keyPoints": [
+    "KV Cache:缓存 Attention 的 K/V,避免重复计算,大幅降低延迟",
+    "量化:INT8 / INT4,降低显存和延迟,但损失精度",
+    "批处理(Continuous Batching):动态拼 batch,提升吞吐",
+    "PagedAttention:vLLM 的核心,像虚拟内存管理 KV Cache,减少碎片",
+    "vLLM:高吞吐,适合在线服务;TGI:HuggingFace 出品,易用",
+    "流式输出:Server-Sent Events / WebSocket,边生成边返回",
+    "显存计算:模型权重 + KV Cache + 激活值,粗略 = 参数量 × 精度",
+    "部署形态:本地 GPU / 云服务(API) / 私有化部署"
+  ],
+  "commonPitfalls": [
+    "讲不清 KV Cache 为什么能加速",
+    "量化只知道'变快',讲不清精度损失",
+    "不知道 Continuous Batching 和静态 batch 的区别",
+    "显存估算不会,容易 OOM"
+  ],
+  "interviewQuestions": [
+    "KV Cache 是怎么加速推理的?",
+    "量化有哪些方式?精度损失怎么权衡?",
+    "vLLM 为什么吞吐高?PagedAttention 解决什么问题?",
+    "大模型显存怎么估算?"
+  ],
+  "difficulty": "advanced",
+  "sourceType": "curated"
+}

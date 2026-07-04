@@ -1,0 +1,33 @@
+{
+  "id": "backend-fastapi-async-001",
+  "title": "FastAPI 异步接口与 asyncio 并发模型",
+  "direction": "backend",
+  "topic": "框架",
+  "tags": ["FastAPI", "Python", "asyncio", "异步"],
+  "keywords": ["fastapi", "asyncio", "async", "await", "event loop", "uvicorn", "sqlalchemy", "celery", "pydantic"],
+  "summary": "Python 后端面试高频,要能讲清 FastAPI 异步原理、asyncio 事件循环、与同步框架的区别,以及 Celery/SQLAlchemy 在 Python 后端的角色。",
+  "keyPoints": [
+    "FastAPI 基于 ASGI(异步),与 Flask 的 WSGI(同步)是核心区别",
+    "asyncio 事件循环:单线程协程切换,IO 密集型场景吞吐高",
+    "async/await 语法:协程函数需被 await 或事件循环调度才执行",
+    "uvicorn 是 ASGI server,跑 FastAPI;gunicorn 可多 worker 管理 uvicorn",
+    "SQLAlchemy 2.0 支持 async,需用 asyncpg / aiomysql 异步驱动",
+    "Celery:Python 分布式任务队列,常配合 Redis/RabbitMQ 做异步任务",
+    "Pydantic:FastAPI 数据校验与序列化的核心,基于类型注解",
+    "陷阱:在 async 函数里调同步阻塞代码会卡住整个事件循环"
+  ],
+  "commonPitfalls": [
+    "把 FastAPI 当同步框架用,讲不清 async 的价值",
+    "在 async 函数里直接调 requests / 同步 DB 驱动,阻塞事件循环",
+    "讲不清 ASGI 和 WSGI 的区别",
+    "以为 asyncio 是多线程,讲不清协程切换原理"
+  ],
+  "interviewQuestions": [
+    "FastAPI 为什么快?和 Flask 有什么区别?",
+    "asyncio 的事件循环是怎么工作的?",
+    "FastAPI 里怎么用 SQLAlchemy 做异步查询?",
+    "Celery 在 Python 后端一般解决什么问题?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

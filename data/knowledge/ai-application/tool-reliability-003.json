@@ -1,0 +1,37 @@
+{
+  "id": "ai-application-tool-reliability-003",
+  "title": "Tool Calling 稳定性、超时、重试、降级",
+  "direction": "ai-application",
+  "topic": "Agent 工程",
+  "tags": ["Tool Calling", "Agent", "稳定性", "降级"],
+  "keywords": ["tool calling", "function calling", "agent", "超时", "重试", "降级", "fallback", "工具调用", "稳定性", "错误处理"],
+  "summary": "AI 应用方向面试考点,重点考察 Tool Calling 的稳定性设计、错误处理、降级策略。能讲清'工具调用失败时 Agent 怎么不崩'比会用 OpenAI Function Calling 更重要。",
+  "keyPoints": [
+    "Tool Calling 流程:LLM 决定调用哪个工具 → 解析参数 → 执行工具 → 把结果喂回 LLM → 继续推理",
+    "失败点:LLM 参数解析错 / 工具超时 / 工具抛异常 / 结果过大 token 超限",
+    "超时设计:每个工具设独立超时(查询类 3-5s,写操作 10s),超时后给 LLM 明确的'工具超时'反馈",
+    "重试策略:参数校验失败不重试(让 LLM 重新生成参数),网络抖动重试(指数退避,最多 3 次)",
+    "降级方案:工具失败 → LLM 用自身知识兜底 → 或返回'当前无法执行该操作'给用户",
+    "参数校验:LLM 生成的参数必须用 JSON Schema 校验,不合规直接拒绝并让 LLM 重试",
+    "结果截断:工具返回大数据时截断或摘要,防止 token 爆掉,明确告诉 LLM '数据已截断'",
+    "循环防护:限制 Agent 最大工具调用轮次(如 10 轮),防止 LLM 反复调用同一工具死循环"
+  ],
+  "commonPitfalls": [
+    "LLM 生成的参数直接传给工具,不做校验,参数错导致工具崩溃",
+    "工具超时不设,慢工具拖死整个 Agent,用户等半天没响应",
+    "工具失败直接抛异常给 LLM,LLM 不会处理,返回乱码错误",
+    "不限制工具调用轮次,LLM 陷入'调用-失败-再调用'死循环,token 烧光",
+    "工具返回结果不截断,一次查询返回 10 万字,context 直接爆",
+    "降级方案缺失,工具挂了整个对话就崩,没有兜底回复"
+  ],
+  "interviewQuestions": [
+    "Tool Calling 的完整流程是什么?有哪些失败点?",
+    "工具调用超时了你怎么处理?",
+    "LLM 生成的工具参数不对,你怎么处理?",
+    "Agent 陷入死循环(反复调用同一工具),怎么防?",
+    "工具失败时,你怎么让 Agent 优雅降级?",
+    "你怎么限制工具返回结果的大小?"
+  ],
+  "difficulty": "advanced",
+  "sourceType": "curated"
+}

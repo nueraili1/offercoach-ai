@@ -1,0 +1,54 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#F6F8F4"/>
+  <rect x="24" y="20" width="1552" height="1060" rx="20" fill="#FBFCF8" stroke="#D9E0D2"/>
+  <rect x="24" y="20" width="1552" height="72" rx="20" fill="#F8FAF5"/>
+  <line x1="24" y1="92" x2="1576" y2="92" stroke="#D9E0D2"/>
+  <text x="68" y="63" fill="#163A2D" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">OfferCoach</text>
+  <text x="1360" y="61" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">本轮复盘</text>
+
+  <rect x="44" y="112" width="220" height="948" fill="#F8FAF5"/>
+  <line x1="264" y1="112" x2="264" y2="1060" stroke="#D9E0D2"/>
+  <text x="68" y="164" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">复盘导航</text>
+  <text x="68" y="228" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">综合评分</text>
+  <text x="68" y="268" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">五维表现</text>
+  <text x="68" y="308" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">主要失分点</text>
+  <text x="68" y="348" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">建议回答</text>
+  <text x="68" y="388" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">下次重点</text>
+
+  <text x="292" y="160" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">综合面试 / 复盘报告</text>
+  <text x="292" y="236" fill="#142A20" font-size="64" font-family="Georgia, PingFang SC, serif" font-weight="700">82 分，本轮复盘</text>
+  <text x="292" y="282" fill="#6B7B73" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif">不是告诉你学了什么，而是告诉你这轮为什么失分，下次怎么答更像高分候选人。</text>
+  <line x1="292" y1="320" x2="1540" y2="320" stroke="#D9E0D2"/>
+
+  <rect x="292" y="352" width="810" height="170" rx="18" fill="#FCFDFB" stroke="#D9E0D2"/>
+  <text x="324" y="404" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">综合结论</text>
+  <text x="324" y="450" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">项目经历真实，表达稳定，能说出部分量化结果。</text>
+  <text x="324" y="488" fill="#6B7B73" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">但追问到缓存异常预案时，回答停在概念层，没有展开系统级兜底方案。</text>
+
+  <rect x="1128" y="352" width="412" height="170" rx="18" fill="#F8FAF5" stroke="#D9E0D2"/>
+  <text x="1158" y="404" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">五维评分</text>
+  <text x="1158" y="446" fill="#142A20" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">知识准确性 84</text>
+  <text x="1158" y="478" fill="#142A20" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">表达清晰度 81</text>
+  <text x="1354" y="446" fill="#142A20" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">项目深度 79</text>
+  <text x="1354" y="478" fill="#142A20" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">逻辑结构 83</text>
+  <text x="1158" y="510" fill="#142A20" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">追问表现 74</text>
+
+  <text x="292" y="584" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">主要失分点</text>
+  <rect x="292" y="614" width="1248" height="180" rx="18" fill="#FBFCF8" stroke="#E1E7DD"/>
+  <text x="324" y="664" fill="#142A20" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">1. 说了 Redis 的作用，但没说异常链路</text>
+  <text x="324" y="702" fill="#6B7B73" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">面试官继续问“挂了怎么办”时，没有从限流、降级、热点保护、监控告警这几个层次展开。</text>
+  <text x="324" y="746" fill="#142A20" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">2. 数据量化有开头，但没有补充前后对比口径</text>
+
+  <text x="292" y="848" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">建议回答</text>
+  <rect x="292" y="878" width="820" height="154" rx="18" fill="#FCFDFB" stroke="#D9E0D2"/>
+  <text x="324" y="926" fill="#23372E" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">我们引入 Redis 的核心目标是削峰和降低读延迟。为了避免 Redis 故障直接击穿数据库，</text>
+  <text x="324" y="960" fill="#23372E" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">我们额外做了热点 Key 保护、接口限流和降级返回，同时监控命中率和慢查询指标。</text>
+
+  <rect x="1128" y="826" width="412" height="206" rx="18" fill="#F8FAF5" stroke="#D9E0D2"/>
+  <text x="1158" y="876" fill="#142A20" font-size="26" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">下次重点</text>
+  <text x="1158" y="920" fill="#245C43" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">优先补：缓存异常 / 降级限流 / 项目量化表达</text>
+  <rect x="1158" y="952" width="126" height="42" rx="12" fill="#EEF3EA" stroke="#D3DDCF"/>
+  <text x="1182" y="979" fill="#1B3E2F" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">去练相关题</text>
+  <rect x="1300" y="952" width="126" height="42" rx="12" fill="#1E7A53"/>
+  <text x="1332" y="979" fill="white" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">再练一轮</text>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "id": "ai-application-agent-tool-calling-001",
+  "title": "Agent 工具调用:Function Calling 与编排",
+  "direction": "ai-application",
+  "topic": "Agent",
+  "tags": ["Agent", "大模型应用", "工程化"],
+  "keywords": ["agent", "tool", "工具调用", "function calling", "编排", "react", "plan-and-execute", "多轮"],
+  "summary": "Agent 是大模型应用核心,要能讲清 Function Calling 机制、ReAct/Plan-and-Execute 编排模式的差异和落地难点。",
+  "keyPoints": [
+    "Function Calling:模型输出结构化工具调用 JSON,而非自然语言",
+    "ReAct 模式:Thought → Action → Observation 循环,边想边做",
+    "Plan-and-Execute:先规划全部步骤,再逐步执行,适合复杂任务",
+    "多轮工具调用:模型根据 Observation 决定继续调用还是结束",
+    "工具描述:JSON Schema 定义工具名/参数/返回,模型据此选择",
+    "落地难点:工具选择错误 / 参数幻觉 / 循环调用 / 上下文爆炸",
+    "工程化:工具结果截断 / 错误重试 / 最大步数限制 / 人工介入",
+    "LangChain vs 自研:LangChain 上手快但黑盒,自研可控但成本高"
+  ],
+  "commonPitfalls": [
+    "只会调 LangChain Agent,讲不清 ReAct 原理",
+    "讲不清 Function Calling 和普通 prompt 的区别",
+    "没有考虑工具调用失败的容错",
+    "上下文无限增长导致 token 超限"
+  ],
+  "interviewQuestions": [
+    "Function Calling 是怎么工作的?",
+    "ReAct 和 Plan-and-Execute 有什么区别?",
+    "Agent 工具调用失败怎么处理?",
+    "Agent 多轮调用的上下文怎么管理?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

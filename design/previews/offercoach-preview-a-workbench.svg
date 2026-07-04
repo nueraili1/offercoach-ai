@@ -1,0 +1,95 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#F6F8F4"/>
+  <rect x="24" y="20" width="1552" height="1060" rx="20" fill="#FBFCF8" stroke="#D9E0D2"/>
+  <rect x="24" y="20" width="1552" height="72" rx="20" fill="#F8FAF5"/>
+  <line x1="24" y1="92" x2="1576" y2="92" stroke="#D9E0D2"/>
+  <circle cx="68" cy="56" r="12" fill="#245C43"/>
+  <text x="98" y="63" fill="#163A2D" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">OfferCoach</text>
+  <text x="1360" y="61" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">面试工作台</text>
+
+  <rect x="44" y="112" width="214" height="948" fill="#F8FAF5"/>
+  <line x1="258" y1="112" x2="258" y2="1060" stroke="#D9E0D2"/>
+  <text x="68" y="162" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">导航</text>
+
+  <rect x="56" y="184" width="190" height="58" rx="12" fill="#E4EFE6"/>
+  <text x="84" y="221" fill="#17392C" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">首页</text>
+  <text x="84" y="292" fill="#2B3D35" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">模拟面试</text>
+  <text x="84" y="356" fill="#2B3D35" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">岗位导入</text>
+  <text x="84" y="420" fill="#2B3D35" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">题库练习</text>
+  <text x="84" y="484" fill="#2B3D35" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">复盘记录</text>
+
+  <text x="68" y="590" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">今天进度</text>
+  <text x="68" y="646" fill="#163A2D" font-size="44" font-family="Georgia, PingFang SC, serif" font-weight="700">82</text>
+  <text x="132" y="646" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">最近得分</text>
+  <line x1="56" y1="674" x2="236" y2="674" stroke="#D9E0D2"/>
+  <text x="68" y="720" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">本周已练 4 次</text>
+  <text x="68" y="760" fill="#617066" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">薄弱项：项目追问</text>
+
+  <rect x="286" y="124" width="826" height="924" fill="#FBFCF8"/>
+  <text x="314" y="172" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">今日练习</text>
+  <text x="314" y="252" fill="#142A20" font-size="70" font-family="Georgia, PingFang SC, serif" font-weight="700">面试工作台</text>
+  <text x="314" y="300" fill="#6B7B73" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif">开始一轮真实问答，结束后直接看复盘和建议回答。</text>
+
+  <line x1="314" y1="338" x2="1080" y2="338" stroke="#D9E0D2"/>
+  <text x="314" y="392" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">快速开始</text>
+  <rect x="314" y="420" width="220" height="64" rx="14" fill="#1E7A53"/>
+  <text x="356" y="461" fill="white" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">开始练习</text>
+  <rect x="552" y="420" width="188" height="64" rx="14" fill="#EEF3EA" stroke="#D3DDCF"/>
+  <text x="598" y="461" fill="#1B3E2F" font-size="26" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">岗位导入</text>
+  <rect x="758" y="420" width="160" height="64" rx="14" fill="#EEF3EA" stroke="#D3DDCF"/>
+  <text x="802" y="461" fill="#1B3E2F" font-size="26" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">题库</text>
+
+  <line x1="314" y1="526" x2="1080" y2="526" stroke="#D9E0D2"/>
+  <text x="314" y="580" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">练习路径</text>
+
+  <line x1="314" y1="624" x2="1080" y2="624" stroke="#E4E9DE"/>
+  <text x="320" y="614" fill="#163A2D" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">01</text>
+  <text x="380" y="614" fill="#142A20" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">选择场景</text>
+  <text x="760" y="614" fill="#6B7B73" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">后端 / 前端 / 测开 / AI / 综合</text>
+
+  <line x1="314" y1="716" x2="1080" y2="716" stroke="#E4E9DE"/>
+  <text x="320" y="706" fill="#163A2D" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">02</text>
+  <text x="380" y="706" fill="#142A20" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">连续问答</text>
+  <text x="760" y="706" fill="#6B7B73" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">项目追问、压力面、反问环节</text>
+
+  <line x1="314" y1="808" x2="1080" y2="808" stroke="#E4E9DE"/>
+  <text x="320" y="798" fill="#163A2D" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif">03</text>
+  <text x="380" y="798" fill="#142A20" font-size="30" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">查看复盘</text>
+  <text x="760" y="798" fill="#6B7B73" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">五维评分、建议回答、补弱题</text>
+
+  <line x1="314" y1="900" x2="1080" y2="900" stroke="#E4E9DE"/>
+  <text x="314" y="956" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">最近一次复盘</text>
+  <text x="314" y="1002" fill="#6B7B73" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">缓存击穿回答不够完整，项目量化表达偏弱，建议优先重练项目追问。</text>
+
+  <rect x="1134" y="124" width="416" height="924" fill="#FBFCF8"/>
+  <text x="1162" y="172" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">面试场景</text>
+  <line x1="1162" y1="194" x2="1522" y2="194" stroke="#D9E0D2"/>
+
+  <text x="1162" y="252" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">后端实习</text>
+  <text x="1438" y="252" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">20 分钟</text>
+  <text x="1162" y="290" fill="#6B7B73" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">项目、数据库、缓存、排障表达</text>
+  <line x1="1162" y1="324" x2="1522" y2="324" stroke="#E4E9DE"/>
+
+  <text x="1162" y="388" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">前端实习</text>
+  <text x="1438" y="388" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">18 分钟</text>
+  <text x="1162" y="426" fill="#6B7B73" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">框架原理、性能、工程化、项目细节</text>
+  <line x1="1162" y1="460" x2="1522" y2="460" stroke="#E4E9DE"/>
+
+  <text x="1162" y="524" fill="#142A20" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">综合面试</text>
+  <text x="1438" y="524" fill="#6B7B73" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">25 分钟</text>
+  <text x="1162" y="562" fill="#6B7B73" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">自我介绍、项目深挖、基础题、反问</text>
+  <line x1="1162" y1="596" x2="1522" y2="596" stroke="#E4E9DE"/>
+
+  <text x="1162" y="668" fill="#809184" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif">手机端样式预览</text>
+  <rect x="1232" y="700" width="220" height="294" rx="28" fill="#FCFDF9" stroke="#CED8CA" stroke-width="2"/>
+  <rect x="1250" y="730" width="184" height="26" rx="13" fill="#E6EFE6"/>
+  <text x="1272" y="748" fill="#19392C" font-size="16" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">今日练习</text>
+  <text x="1254" y="792" fill="#11261D" font-size="28" font-family="Georgia, PingFang SC, serif" font-weight="700">面试工作台</text>
+  <line x1="1250" y1="812" x2="1434" y2="812" stroke="#D9E0D2"/>
+  <text x="1254" y="848" fill="#11261D" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">开始练习</text>
+  <line x1="1250" y1="864" x2="1434" y2="864" stroke="#E6EADF"/>
+  <text x="1254" y="900" fill="#11261D" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">岗位导入</text>
+  <line x1="1250" y1="916" x2="1434" y2="916" stroke="#E6EADF"/>
+  <text x="1254" y="952" fill="#11261D" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">复盘记录</text>
+  <rect x="1250" y="966" width="184" height="10" rx="5" fill="#EBF0E8"/>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "id": "frontend-frontend-engineering-001",
+  "title": "前端工程化:Webpack / Vite / Tree Shaking",
+  "direction": "frontend",
+  "topic": "工程化",
+  "tags": ["工程化", "Webpack", "Vite", "构建"],
+  "keywords": ["webpack", "vite", "工程化", "构建", "tree shaking", "懒加载", "代码分割", "babel"],
+  "summary": "工程化是前端考察点,要能讲清 Webpack/Vite 的构建原理差异、Tree Shaking 原理和代码分割策略。",
+  "keyPoints": [
+    "Webpack:bundle everything,入口 → 模块依赖图 → chunk → 产物",
+    "Vite:dev 用原生 ESM + 依赖预构建,prod 用 Rollup",
+    "Vite dev 快的原因:不打包,按需编译,浏览器原生 ESM",
+    "Tree Shaking:基于 ES Module 静态分析,删除未使用代码",
+    "Tree Shaking 前提:ESM / 无副作用(sideEffects: false)",
+    "代码分割:动态 import() / SplitChunksPlugin / 入口分割",
+    "懒加载:import() 返回 Promise,运行时加载",
+    "Babel:AST 转换,JSX → JS / ES6+ → ES5"
+  ],
+  "commonPitfalls": [
+    "只会用 Vite,讲不清 Vite dev 为什么快",
+    "讲不清 Tree Shaking 的前提(ESM + sideEffects)",
+    "不知道代码分割和懒加载的区别",
+    "讲不清 Webpack 的构建流程"
+  ],
+  "interviewQuestions": [
+    "Webpack 和 Vite 有什么区别?Vite 为什么快?",
+    "Tree Shaking 是怎么工作的?有什么前提?",
+    "代码分割和懒加载怎么实现?",
+    "Babel 是怎么把 JSX 转成 JS 的?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

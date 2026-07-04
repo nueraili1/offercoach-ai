@@ -1,0 +1,37 @@
+{
+  "id": "frontend-package-build-003",
+  "title": "前端打包构建、Tree Shaking、Code Split",
+  "direction": "frontend",
+  "topic": "工程化",
+  "tags": ["打包", "Webpack", "Vite", "Tree Shaking"],
+  "keywords": ["打包", "webpack", "vite", "tree shaking", "code split", "chunk", "懒加载", "按需加载", "bundle", "esm"],
+  "summary": "前端面试高频考点,重点考察打包原理、Tree Shaking 条件、Code Split 策略。能讲清'为什么 ESM 才能 Tree Shaking'比背配置更重要。",
+  "keyPoints": [
+    "打包本质:把多模块合并成少量 chunk,减少 HTTP 请求数,支持压缩/混淆/Tree Shaking",
+    "Webpack vs Vite:Webpack 开发时全量打包,Vite 开发时用 ESM 按需加载,生产用 Rollup 打包",
+    "Tree Shaking 原理:基于 ESM 静态分析,未使用的 export 会被剔除。CommonJS 不能 Tree Shaking",
+    "Tree Shaking 条件:必须 ESM、必须无副作用(sideEffects: false)、生产模式才开启",
+    "Code Split 方式:动态 import() / 多入口 / SplitChunksPlugin(抽取公共依赖)",
+    "懒加载:路由级懒加载(React.lazy) + 组件级懒加载,首屏只加载必要代码",
+    "Bundle 分析:webpack-bundle-analyzer / source-map-explorer,找出体积大头",
+    "优化手段:externals 抽离大库(CDN)、gzip/brotli 压缩、图片压缩、按需引入(如 lodash-es)"
+  ],
+  "commonPitfalls": [
+    "Tree Shaking 配了 sideEffects 但用 CommonJS(require),根本没摇掉",
+    "整包 import lodash,Tree Shaking 不生效,bundle 多 70KB",
+    "首屏把所有路由都打进去,白屏 3 秒",
+    "Code Split 切太碎,首屏几十个请求,反而更慢",
+    "讲不清 Webpack 和 Vite 区别,只说'Vite 快'",
+    "Bundle 体积大但不会分析,优化全靠拍脑袋"
+  ],
+  "interviewQuestions": [
+    "Tree Shaking 是什么?为什么必须是 ESM 才能生效?",
+    "Webpack 和 Vite 有什么区别?为什么 Vite 开发快?",
+    "你怎么做代码分割?有哪些方式?",
+    "首屏加载慢,你怎么排查和优化?",
+    "sideEffects 这个字段有什么用?",
+    "你项目里 bundle 体积大概多少?怎么降下来的?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

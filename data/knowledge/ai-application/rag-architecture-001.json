@@ -1,0 +1,33 @@
+{
+  "id": "ai-application-rag-architecture-001",
+  "title": "RAG 系统架构:切片、索引、检索、生成",
+  "direction": "ai-application",
+  "topic": "RAG",
+  "tags": ["RAG", "架构", "大模型应用"],
+  "keywords": ["rag", "架构", "切片", "chunking", "索引", "检索", "生成", "上下文", "知识库"],
+  "summary": "RAG 系统完整架构,要能讲清文档切片策略、索引构建、检索增强和生成控制的完整链路。",
+  "keyPoints": [
+    "RAG 流程:文档 → 切片 → Embedding → 入库 → 检索 → 拼 prompt → 生成",
+    "切片策略:固定长度 / 按段落 / 按语义 / 重叠切片",
+    "切片粒度权衡:太小丢上下文,太大召回噪声多",
+    "元数据:每个 chunk 带 source/page/direction,支持过滤",
+    "检索增强:向量召回 + 关键词召回 + rerank + 上下文压缩",
+    "Prompt 拼接:system + 检索上下文 + 用户问题,控制 token",
+    "生成控制:引用来源 / 拒答兜底 / 输出格式约束",
+    "工程优化:缓存热门 query / 异步索引更新 / 多路召回并行"
+  ],
+  "commonPitfalls": [
+    "切片策略随意,讲不清为什么这么切",
+    "检索结果直接拼进 prompt,不做压缩和去重",
+    "没有引用来源,无法溯源",
+    "讲不清 RAG 和微调的区别(RAG 是外挂知识,微调是内化能力)"
+  ],
+  "interviewQuestions": [
+    "RAG 系统的完整流程是什么?",
+    "文档切片有哪些策略?怎么选?",
+    "检索结果怎么拼进 prompt?",
+    "RAG 和微调有什么区别?什么场景用 RAG?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

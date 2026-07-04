@@ -1,0 +1,37 @@
+{
+  "id": "frontend-virtual-dom-003",
+  "title": "Virtual DOM、diff、真实渲染成本",
+  "direction": "frontend",
+  "topic": "渲染原理",
+  "tags": ["Virtual DOM", "diff", "React", "渲染"],
+  "keywords": ["virtual dom", "虚拟dom", "diff", " reconciler", "fiber", "真实dom", "渲染成本", "批量更新", "key"],
+  "summary": "前端面试高频考点,重点考察 Virtual DOM 存在意义、diff 算法优化、key 的作用。能讲清'为什么列表要加 key'比背概念更重要。",
+  "keyPoints": [
+    "Virtual DOM 本质:JS 对象描述 UI 树,跨平台 + 批量更新 + 最小化 DOM 操作",
+    "Virtual DOM 不是'比真实 DOM 快',而是'比直接操作 DOM 更好维护,且大部分场景不慢'",
+    "diff 算法三大假设:同层比较、类型不同直接替换、用 key 标识列表项,把 O(n³) 降到 O(n)",
+    "同层 diff:同类型复用 DOM 节点,只更新属性;不同类型(如 div→span)销毁重建",
+    "列表 key 的作用:让 diff 能识别'哪些项移动了/删除了',避免无谓重建,不能用 index 当 key",
+    "React Fiber:把递归 diff 拆成可中断的任务链,支持时间切片,大列表不卡主线程",
+    "批量更新: setState 在事件处理里会被批处理,多次 setState 合并成一次渲染",
+    "真实 DOM 成本:回流(布局)+ 重绘(绘制),Virtual DOM 通过 diff 最小化这两类操作"
+  ],
+  "commonPitfalls": [
+    "说'Virtual DOM 比真实 DOM 快',被面试官一问就露馅",
+    "列表用 index 当 key,排序/插入时 DOM 错乱、组件状态错位",
+    "讲不清 diff 的三大假设,只能说'同层比较'",
+    "把 Fiber 和 diff 混为一谈,讲不清 Fiber 解决的是'同步 diff 阻塞主线程'",
+    "setState 批处理只在 React 事件里生效,setTimeout/Promise 里不批处理,容易答错",
+    "不知道 Virtual DOM 跨平台的本质,讲不清 React Native 怎么复用 React"
+  ],
+  "interviewQuestions": [
+    "Virtual DOM 是什么?它为什么比直接操作 DOM 更好?",
+    "Virtual DOM 一定比真实 DOM 快吗?为什么?",
+    "React 的 diff 算法是怎么工作的?有哪些优化?",
+    "列表为什么要加 key?用 index 当 key 有什么问题?",
+    "React Fiber 解决了什么问题?和 diff 有什么关系?",
+    "setState 为什么是异步的?什么场景下不批处理?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

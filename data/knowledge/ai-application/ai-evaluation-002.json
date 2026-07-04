@@ -1,0 +1,37 @@
+{
+  "id": "ai-application-ai-evaluation-002",
+  "title": "AI 应用效果评估",
+  "direction": "ai-application",
+  "topic": "AI 评估",
+  "tags": ["AI 评估", "RAG 评估", "评测", "指标"],
+  "keywords": ["ai 评估", "rag 评估", "ragas", "faithfulness", "answer relevance", "召回率", "准确率", "hallucination", "评测集", "ab 测试"],
+  "summary": "AI 应用方向面试高频考点,重点考察 RAG 系统评估指标、评测方法、人工 vs 自动评估取舍。能讲清'为什么准确率不能只看端到端'比背指标名更重要。",
+  "keyPoints": [
+    "RAG 评估三段:检索质量(召回/准确) + 生成质量(忠实/相关) + 端到端(用户满意度)",
+    "RAGAS 框架核心指标:Faithfulness(生成内容是否忠于检索结果)、Answer Relevance(回答是否切题)、Context Precision/Recall(检索质量)",
+    "检索质量指标:Recall@K(前 K 条是否命中)、MRR(平均倒数排名)、NDCG(归一化折损增益)",
+    "生成质量指标:BLEU/NLP 之类自动指标 + LLM-as-a-Judge + 人工标注,各有局限",
+    "幻觉(Hallucination)评估:与知识源比对、自洽性检查、多采样一致性",
+    "评测集构建:真实 query + 人工标注 + 难例挖掘,定期更新防止数据污染",
+    "AB 测试:对照组 vs 实验组,看业务指标(满意度/转化/重写率)而非只看模型指标",
+    "评估成本权衡:全量人工贵但准、LLM-as-a-Judge 便宜但有偏、自动指标快但片面"
+  ],
+  "commonPitfalls": [
+    "只看端到端准确率,不知道拆成检索 + 生成两段定位问题",
+    "评测集和训练集有重叠,指标虚高,上线效果差",
+    "用 BLEU/ROUGE 评估开放生成,忽略它们对语义不敏感",
+    "LLM-as-a-Judge 用同款模型自评,有偏好失真",
+    "评估只看离线指标,不做 AB 测试,模型指标涨了业务指标反而降",
+    "幻觉率靠人工肉眼估,样本量太小,置信度低"
+  ],
+  "interviewQuestions": [
+    "你怎么评估一个 RAG 系统的效果?用哪些指标?",
+    "RAGAS 的 Faithfulness 和 Answer Relevance 分别衡量什么?",
+    "检索质量怎么评估?Recall@K 和 MRR 有什么区别?",
+    "LLM-as-a-Judge 有什么局限?怎么缓解?",
+    "你的 AI 应用上线后,怎么持续监控效果?",
+    "如果离线评测指标涨了但 AB 测试业务指标降了,你怎么分析?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

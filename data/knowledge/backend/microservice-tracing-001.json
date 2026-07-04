@@ -1,0 +1,33 @@
+{
+  "id": "backend-microservice-tracing-001",
+  "title": "微服务链路追踪与可观测性",
+  "direction": "backend",
+  "topic": "可观测性",
+  "tags": ["微服务", "可观测性", "链路追踪", "工程化"],
+  "keywords": ["微服务", "链路追踪", "trace", "span", "jaeger", "zipkin", "skywalking", "opentelemetry", "监控"],
+  "summary": "工程化能力考察点,要能讲清 Trace/Span 模型、全链路压测、可观测性三件套(日志、指标、链路)在线上排查中的作用。",
+  "keyPoints": [
+    "可观测性三件套:Logs(日志) / Metrics(指标) / Traces(链路)",
+    "Trace 模型:一个请求经过的所有服务组成一棵 Trace 树",
+    "Span:Trace 中的一个操作单元,含开始/结束时间、标签、日志",
+    "TraceId / SpanId / ParentSpanId 的传递机制(HTTP header / MDC)",
+    "采样策略:全量采样(性能差) / 概率采样 / 尾部采样(优先采异常)",
+    "OpenTelemetry 是统一标准,Jaeger/Zipkin/SkyWalking 是实现",
+    "线上排查链路:告警 → 看指标(Grafana) → 查链路(Jaeger) → 看日志(ELK)",
+    "全链路压测:压测流量打标 + 影子库 + 流量隔离"
+  ],
+  "commonPitfalls": [
+    "只会说'用 SkyWalking',讲不清 Trace/Span 模型",
+    "讲不清 TraceId 怎么在服务间传递(HTTP header)",
+    "不知道采样策略,以为链路追踪是全量记录",
+    "讲不清可观测性三件套的区别和协作关系"
+  ],
+  "interviewQuestions": [
+    "链路追踪的 Trace 和 Span 是什么关系?",
+    "TraceId 怎么在微服务之间传递?",
+    "线上一个请求慢了,你怎么定位是哪个服务的问题?",
+    "链路追踪为什么要采样?采样策略有哪些?"
+  ],
+  "difficulty": "advanced",
+  "sourceType": "curated"
+}

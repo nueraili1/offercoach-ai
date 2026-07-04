@@ -1,0 +1,33 @@
+{
+  "id": "frontend-performance-metrics-001",
+  "title": "前端性能指标与首屏优化",
+  "direction": "frontend",
+  "topic": "性能优化",
+  "tags": ["性能优化", "指标", "Core Web Vitals"],
+  "keywords": ["性能", "性能优化", "首屏", "lcp", "fid", "cls", "core web vitals", "白屏", "fp"],
+  "summary": "性能优化必考,要能讲清 Core Web Vitals 三大指标、首屏优化手段和性能测量方法。",
+  "keyPoints": [
+    "Core Web Vitals:LCP(最大内容渲染) / FID(首次输入延迟) / CLS(累积布局偏移)",
+    "LCP < 2.5s 优秀,< 4s 需优化;FID < 100ms;CLS < 0.1",
+    "FP(首次绘制) vs FCP(首次内容绘制) vs LCP",
+    "白屏时间:导航开始 → 浏览器开始渲染内容",
+    "首屏优化:资源压缩 / CDN / 懒加载 / 预渲染 / 关键 CSS 内联",
+    "图片优化:WebP / 懒加载 / 响应式图片(srcset) / CDN 缩略图",
+    "代码优化:Tree Shaking / 代码分割 / 按需加载",
+    "测量工具:Lighthouse / Performance API / Web Vitals 库"
+  ],
+  "commonPitfalls": [
+    "背不出 Core Web Vitals 的三大指标",
+    "讲不清 LCP 和 FCP 的区别",
+    "首屏优化只会说'用 CDN',讲不清完整链路",
+    "不知道怎么测量性能指标"
+  ],
+  "interviewQuestions": [
+    "Core Web Vitals 有哪些指标?各自阈值?",
+    "LCP 和 FCP 有什么区别?",
+    "首屏加载慢怎么优化?讲讲完整思路。",
+    "怎么测量前端性能?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "frontend-browser-render-001",
+  "title": "浏览器渲染与事件循环",
+  "direction": "frontend",
+  "topic": "浏览器原理",
+  "tags": ["浏览器", "原理", "渲染", "事件循环"],
+  "keywords": ["浏览器", "渲染", "事件循环", "event loop", "宏任务", "微任务", "requestanimationframe", "重排", "重绘"],
+  "summary": "前端基础原理必考,要能讲清浏览器渲染流水线、宏任务/微任务执行顺序、重排重绘的触发条件和优化手段。",
+  "keyPoints": [
+    "渲染流水线:HTML→DOM / CSS→CSSOM → Render Tree → Layout → Paint → Composite",
+    "事件循环:执行栈清空 → 微任务队列清空 → 一个宏任务 → 渲染(如有需要) → 循环",
+    "微任务:Promise.then / queueMicrotask / MutationObserver",
+    "宏任务:setTimeout / setInterval / I/O / UI 事件",
+    "requestAnimationFrame:在渲染前执行,适合动画",
+    "重排(reflow):改变几何属性(width/height/position)触发,代价大",
+    "重绘(repaint):改变外观属性(color/background)触发,代价小",
+    "优化:用 transform 替代 top/left(走合成层,不触发重排)"
+  ],
+  "commonPitfalls": [
+    "讲不清宏任务和微任务的执行顺序",
+    "分不清重排和重绘,不知道哪个代价大",
+    "不知道 requestAnimationFrame 在事件循环的哪一步",
+    "讲不清 transform 为什么比 top/left 快"
+  ],
+  "interviewQuestions": [
+    "浏览器的渲染流程是什么?",
+    "宏任务和微任务的执行顺序?",
+    "重排和重绘有什么区别?哪个代价大?",
+    "为什么用 transform 做动画比用 top/left 好?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

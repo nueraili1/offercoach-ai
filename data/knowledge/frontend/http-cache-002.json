@@ -1,0 +1,37 @@
+{
+  "id": "frontend-http-cache-002",
+  "title": "强缓存、协商缓存、前端缓存策略",
+  "direction": "frontend",
+  "topic": "HTTP 缓存",
+  "tags": ["HTTP 缓存", "性能优化", "强缓存", "协商缓存"],
+  "keywords": ["http 缓存", "强缓存", "协商缓存", "cache-control", "etag", "last-modified", "expires", "304", "200 from cache", "缓存策略"],
+  "summary": "前端面试高频考点,重点考察强缓存/协商缓存的触发条件、Cache-Control 各字段含义、缓存策略选型。能讲清'为什么改了 JS 上线后用户没更新'比背字段更重要。",
+  "keyPoints": [
+    "强缓存:浏览器直接用本地副本,不发请求,状态码 200 (from disk/memory cache)",
+    "强缓存控制头:Cache-Control(max-age / no-cache / no-store / public / private) + Expires(HTTP1.0,已过时)",
+    "no-cache 不是不缓存,是'每次都要协商';no-store 才是彻底不缓存",
+    "协商缓存:发请求问服务器'还能不能用',能用返回 304,不能用返回 200 + 新资源",
+    "协商缓存头:ETag/If-None-Match(优先级高,精确到内容 hash) + Last-Modified/If-Modified-Since(精确到秒)",
+    "缓存决策树:看资源是否常变 → 不变用强缓存;会变用协商缓存;敏感数据用 no-store",
+    "前端构建产物带 hash 文件名 + 长强缓存(1 年),HTML 文件用 no-cache 协商",
+    "缓存位置:Service Worker → Memory Cache → Disk Cache → Push Cache(HTTP2),命中顺序从上到下"
+  ],
+  "commonPitfalls": [
+    "no-cache 和 no-store 分不清,以为 no-cache 就是不缓存",
+    "讲不清 ETag 比 Last-Modified 优先级高的原因(精度问题)",
+    "前端打包不带 hash,改了代码上线用户还是老版本,只会让用户强刷",
+    "HTML 也设了长强缓存,导致用户拿不到新版本 HTML",
+    "只知道缓存能加速,讲不清什么资源该缓存什么不该缓存",
+    "Cache-Control 的 max-age 和 Expires 同时存在时谁生效,答错"
+  ],
+  "interviewQuestions": [
+    "强缓存和协商缓存有什么区别?分别用什么 HTTP 头控制?",
+    "Cache-Control 的 no-cache 和 no-store 有什么区别?",
+    "ETag 和 Last-Modified 谁优先级高?为什么?",
+    "你前端项目上线后,怎么保证用户拿到最新版本?",
+    "浏览器刷新(F5)和强刷(Ctrl+F5)在缓存上有什么不同?",
+    "Service Worker 缓存和 HTTP 缓存是什么关系?命中顺序是怎样的?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

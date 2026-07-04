@@ -1,0 +1,33 @@
+{
+  "id": "backend-api-design-001",
+  "title": "RESTful API 设计与版本管理",
+  "direction": "backend",
+  "topic": "工程化",
+  "tags": ["API", "REST", "工程化", "设计"],
+  "keywords": ["api", "rest", "restful", "http", "版本管理", "状态码", "接口设计"],
+  "summary": "后端工程化基础,要能讲清 RESTful 设计原则、HTTP 状态码语义、API 版本管理和接口幂等设计。",
+  "keyPoints": [
+    "RESTful 核心原则:资源导向 / 用 HTTP 方法表达操作 / 无状态",
+    "HTTP 方法语义:GET(查) / POST(增) / PUT(全量改) / PATCH(部分改) / DELETE(删)",
+    "状态码:2xx 成功 / 3xx 重定向 / 4xx 客户端错 / 5xx 服务端错",
+    "常用状态码:200 / 201 / 204 / 400 / 401 / 403 / 404 / 429 / 500",
+    "版本管理:URL 版本(/v1/users) / Header 版本(Accept) / 查询参数",
+    "幂等设计:GET/PUT/DELETE 天然幂等,POST 需要唯一键保证幂等",
+    "接口规范:统一响应结构(code/message/data) / 分页 / 错误码",
+    "典型场景:订单接口幂等(防重复下单) / 版本升级兼容"
+  ],
+  "commonPitfalls": [
+    "把 RESTful 当成'用 URL 表示资源',忽略 HTTP 方法的语义",
+    "状态码乱用,所有错误都返回 200 + code=1",
+    "讲不清幂等是什么意思,POST 怎么幂等",
+    "版本管理只会说'加 v1',讲不清不同方案的优劣"
+  ],
+  "interviewQuestions": [
+    "RESTful API 的核心设计原则是什么?",
+    "HTTP 的 PUT 和 PATCH 有什么区别?",
+    "POST 接口怎么做幂等?",
+    "API 版本管理有哪些方案?各自优劣?"
+  ],
+  "difficulty": "common",
+  "sourceType": "curated"
+}

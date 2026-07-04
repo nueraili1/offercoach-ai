@@ -1,0 +1,74 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#EEF2EF"/>
+  <rect x="26" y="24" width="1548" height="1052" rx="18" fill="#F9FBF8" stroke="#CBD5CD"/>
+  <rect x="26" y="24" width="1548" height="62" rx="18" fill="#F3F6F3"/>
+  <line x1="26" y1="86" x2="1574" y2="86" stroke="#CBD5CD"/>
+  <text x="64" y="64" fill="#122018" font-size="28" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">OfferCoach</text>
+  <text x="182" y="64" fill="#6A746C" font-size="18" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif">Interview Control Center</text>
+  <text x="1368" y="64" fill="#6A746C" font-size="18" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif">Demo Preview</text>
+
+  <rect x="46" y="106" width="318" height="950" fill="#F7FAF7"/>
+  <line x1="364" y1="106" x2="364" y2="1056" stroke="#CBD5CD"/>
+  <text x="70" y="152" fill="#6A746C" font-size="15" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif">CURRENT FOCUS</text>
+  <text x="70" y="220" fill="#102018" font-size="52" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">综合面试</text>
+  <text x="70" y="264" fill="#5E6A62" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">最适合 Demo 展示的一条主链路</text>
+  <line x1="68" y1="306" x2="340" y2="306" stroke="#DCE3DC"/>
+
+  <text x="70" y="356" fill="#102018" font-size="23" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">今日入口</text>
+  <text x="70" y="402" fill="#36433C" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">开始练习</text>
+  <line x1="68" y1="420" x2="340" y2="420" stroke="#E2E7E2"/>
+  <text x="70" y="468" fill="#36433C" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">岗位导入</text>
+  <line x1="68" y1="486" x2="340" y2="486" stroke="#E2E7E2"/>
+  <text x="70" y="534" fill="#36433C" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">题库练习</text>
+  <line x1="68" y1="552" x2="340" y2="552" stroke="#E2E7E2"/>
+  <text x="70" y="600" fill="#36433C" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif">查看复盘</text>
+
+  <text x="70" y="704" fill="#6A746C" font-size="15" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif">LAST SCORE</text>
+  <text x="70" y="770" fill="#102018" font-size="64" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">82</text>
+  <text x="164" y="770" fill="#5E6A62" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">表达稳定，项目细节待加强</text>
+
+  <rect x="392" y="106" width="732" height="950" fill="#FAFCFA"/>
+  <text x="420" y="154" fill="#6A746C" font-size="15" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif">INTERVIEW DASHBOARD</text>
+  <text x="420" y="224" fill="#0F1F17" font-size="58" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">像控制台一样管理你的面试训练</text>
+  <text x="420" y="268" fill="#5E6A62" font-size="23" font-family="PingFang SC, Microsoft YaHei, sans-serif">桌面端更像工作台，手机端更像随手打开的练习器。</text>
+  <line x1="420" y1="308" x2="1096" y2="308" stroke="#CBD5CD"/>
+
+  <text x="420" y="364" fill="#0F1F17" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">场景列表</text>
+  <text x="420" y="420" fill="#0F1F17" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">后端实习</text>
+  <text x="950" y="420" fill="#6A746C" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">20 分钟</text>
+  <text x="420" y="454" fill="#5E6A62" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">数据库、缓存、接口设计、问题排查</text>
+  <line x1="420" y1="480" x2="1096" y2="480" stroke="#E1E7E1"/>
+
+  <text x="420" y="536" fill="#0F1F17" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">前端实习</text>
+  <text x="950" y="536" fill="#6A746C" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">18 分钟</text>
+  <text x="420" y="570" fill="#5E6A62" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">框架原理、性能优化、工程化、项目取舍</text>
+  <line x1="420" y1="596" x2="1096" y2="596" stroke="#E1E7E1"/>
+
+  <text x="420" y="652" fill="#0F1F17" font-size="28" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">AI 应用</text>
+  <text x="950" y="652" fill="#6A746C" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">22 分钟</text>
+  <text x="420" y="686" fill="#5E6A62" font-size="20" font-family="PingFang SC, Microsoft YaHei, sans-serif">Prompt、RAG、Agent、评估与落地</text>
+  <line x1="420" y1="712" x2="1096" y2="712" stroke="#E1E7E1"/>
+
+  <text x="420" y="808" fill="#0F1F17" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">今日建议</text>
+  <text x="420" y="858" fill="#5E6A62" font-size="22" font-family="PingFang SC, Microsoft YaHei, sans-serif">先跑一轮综合面试，再根据复盘去题库补“项目追问”和“八股表达”。</text>
+
+  <rect x="1152" y="106" width="394" height="950" fill="#F7FAF7"/>
+  <text x="1180" y="154" fill="#6A746C" font-size="15" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif">MOBILE VIEW</text>
+  <rect x="1230" y="196" width="236" height="496" rx="30" fill="#FBFCFA" stroke="#CAD5CC" stroke-width="2"/>
+  <text x="1250" y="242" fill="#6A746C" font-size="14" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif">TODAY</text>
+  <text x="1250" y="286" fill="#102018" font-size="28" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">面试工作台</text>
+  <line x1="1250" y1="306" x2="1448" y2="306" stroke="#DCE3DC"/>
+  <text x="1250" y="348" fill="#102018" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">开始练习</text>
+  <line x1="1250" y1="368" x2="1448" y2="368" stroke="#E6EBE6"/>
+  <text x="1250" y="410" fill="#102018" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">岗位导入</text>
+  <line x1="1250" y1="430" x2="1448" y2="430" stroke="#E6EBE6"/>
+  <text x="1250" y="472" fill="#102018" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">练习题库</text>
+  <line x1="1250" y1="492" x2="1448" y2="492" stroke="#E6EBE6"/>
+  <text x="1250" y="534" fill="#102018" font-size="18" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">最近复盘</text>
+  <line x1="1250" y1="554" x2="1448" y2="554" stroke="#E6EBE6"/>
+  <text x="1250" y="610" fill="#5E6A62" font-size="17" font-family="PingFang SC, Microsoft YaHei, sans-serif">底部导航保留，页面本身以线性列表为主。</text>
+
+  <text x="1180" y="774" fill="#6A746C" font-size="15" font-family="IBM Plex Sans, PingFang SC, Microsoft YaHei, sans-serif">WHY IT FEELS REAL</text>
+  <text x="1180" y="824" fill="#102018" font-size="21" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-weight="700">不是宣传页，而是控制台</text>
+  <text x="1180" y="862" fill="#5E6A62" font-size="19" font-family="PingFang SC, Microsoft YaHei, sans-serif">更适合电脑预览、演示比赛，也更容易继续扩展真实功能模块。</text>
+</svg>

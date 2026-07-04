@@ -1,0 +1,37 @@
+{
+  "id": "ai-application-chunking-strategy-003",
+  "title": "RAG 切块策略、召回粒度、上下文组织",
+  "direction": "ai-application",
+  "topic": "RAG 工程",
+  "tags": ["RAG", "切块", "召回", "上下文"],
+  "keywords": ["rag", "切块", "chunking", "召回", "上下文", "overlap", "语义切块", "滑动窗口", "recall", "粒度"],
+  "summary": "AI 应用方向面试高频考点,重点考察 RAG 切块策略、召回粒度、上下文组织。能讲清'为什么 chunk 太大或太小都不行'比会用 LangChain 更重要。",
+  "keyPoints": [
+    "切块目标:把长文档切成 LLM 能消化的片段(通常 200-1000 token),平衡召回精度和上下文完整性",
+    "固定长度切块:按字符/token 数切,简单但可能切断语义,需要 overlap(重叠 10-20%)",
+    "语义切块:按段落/标题/句子边界切,保留语义完整性,质量高但实现复杂",
+    "Recursively Split:LangChain 提供的层级切分,先按段落,再按句子,再按字符,兼顾语义和长度",
+    "chunk 大小权衡:太大(召回精度差,token 浪费) vs 太小(上下文不完整,答案片面)",
+    "overlap 作用:相邻 chunk 重叠一部分,避免关键信息被切到边界,通常 50-200 token",
+    "元数据增强:每个 chunk 带上标题/章节/来源等元数据,召回时能解释来源,辅助 rerank",
+    "召回后组织:top-k chunk 拼进 prompt,按相关度排序,可加来源标注,过长则摘要压缩"
+  ],
+  "commonPitfalls": [
+    "chunk 大小拍脑袋定,不测试不同大小对召回质量的影响",
+    "切块没 overlap,关键信息被切到两个 chunk 边界,召回都漏",
+    "只按字符数切,把句子切断,语义完整性破坏",
+    "召回 top-k 直接拼进 prompt,不做去重/排序/截断,token 爆掉",
+    "chunk 不带元数据,召回后无法解释来源,可信度低",
+    "把整个文档当一个 chunk,向量检索精度极差"
+  ],
+  "interviewQuestions": [
+    "RAG 的切块策略有哪些?你会怎么选?",
+    "chunk 大小怎么定?太大或太小有什么问题?",
+    "为什么要 overlap?overlap 多少合适?",
+    "语义切块和固定长度切块有什么区别?",
+    "召回的 top-k chunk 怎么拼进 prompt?",
+    "你怎么评估切块质量对 RAG 效果的影响?"
+  ],
+  "difficulty": "advanced",
+  "sourceType": "curated"
+}

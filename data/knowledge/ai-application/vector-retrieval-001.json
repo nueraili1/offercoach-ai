@@ -1,0 +1,33 @@
+{
+  "id": "ai-application-vector-retrieval-001",
+  "title": "向量检索与混合召回",
+  "direction": "ai-application",
+  "topic": "RAG",
+  "tags": ["RAG", "向量检索", "工程化"],
+  "keywords": ["向量", "embedding", "faiss", "milvus", "向量检索", "混合检索", "ann", "hnsw", "余弦相似度"],
+  "summary": "RAG 系统的核心,要能讲清向量检索原理、ANN 算法、混合检索(向量+关键词)方案和工程取舍。",
+  "keyPoints": [
+    "Embedding:把文本映射成高维向量,语义相近则向量相近",
+    "相似度度量:余弦相似度 / 内积 / 欧氏距离",
+    "暴力检索:全量计算,准确但慢,O(N×D)",
+    "ANN 算法:HNSW(图) / IVF(倒排) / PQ(量化压缩)",
+    "HNSW:层次化小世界图,查询快但内存大",
+    "混合检索:向量召回(语义) + 关键词召回(BM25) + 重排(rerank)",
+    "Rerank:用交叉编码器对召回结果重排,提升准确率",
+    "Milvus / FAISS / pgvector:Milvus 分布式,FAISS 单机库,pgvector 集成 PG"
+  ],
+  "commonPitfalls": [
+    "只会说'用向量检索',讲不清 ANN 算法",
+    "讲不清为什么要混合检索(向量召回有漏,关键词补)",
+    "不知道 Rerank 的作用",
+    "选型只会 Milvus,讲不清和 FAISS 的区别"
+  ],
+  "interviewQuestions": [
+    "向量检索是怎么工作的?",
+    "HNSW 算法的原理?",
+    "为什么要做混合检索?向量+关键词怎么融合?",
+    "Milvus 和 FAISS 有什么区别?各自适用什么场景?"
+  ],
+  "difficulty": "advanced",
+  "sourceType": "curated"
+}

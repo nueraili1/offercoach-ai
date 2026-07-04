@@ -1,0 +1,37 @@
+{
+  "id": "frontend-frontend-security-002",
+  "title": "XSS、CSRF、鉴权与前端安全",
+  "direction": "frontend",
+  "topic": "前端安全",
+  "tags": ["前端安全", "XSS", "CSRF", "鉴权", "HTTPS"],
+  "keywords": ["xss", "csrf", "跨站脚本", "跨站请求伪造", "jwt", "cookie", "samesite", "csp", "https", "鉴权", "token"],
+  "summary": "前端面试高频考点,重点考察 XSS/CSRF 攻击原理、防御手段、鉴权方案对比。能讲清'为什么 Cookie SameSite 能防 CSRF'比背定义更重要。",
+  "keyPoints": [
+    "XSS(跨站脚本攻击):攻击者注入恶意脚本,在受害者浏览器执行,盗取 Cookie 或篡改页面",
+    "XSS 三类:存储型(存数据库)、反射型(URL 参数)、DOM 型(前端代码漏洞)",
+    "XSS 防御:输出转义(HTML/JS/URL 上下文不同)、CSP(限制脚本源)、HttpOnly Cookie(防窃取)",
+    "CSRF(跨站请求伪造):借受害者已登录身份发起请求,核心是'浏览器自动带 Cookie'",
+    "CSRF 防御:Token(请求里带服务端下发的随机 token)、SameSite Cookie、Referer/Origin 校验",
+    "JWT vs Session:JWT 无状态、易扩展、但难主动失效;Session 有状态、可强制下线、但服务端要存储",
+    "HTTPS = HTTP + TLS:加密传输防窃听,但加密 ≠ 鉴权,还是要靠 Cookie/Token 做身份",
+    "CSP(内容安全策略):通过 HTTP 头或 meta 限制脚本/样式/图片来源,从源头防 XSS"
+  ],
+  "commonPitfalls": [
+    "XSS 防御只说'转义',讲不清不同上下文(HTML/JS/URL)转义规则不同",
+    "把 XSS 和 CSRF 混为一谈,讲不清 CSRF 为什么能成功(浏览器自动带 Cookie)",
+    "CSRF 防御只会说'用 Token',讲不清 SameSite Cookie 的作用",
+    "JWT 用了但不放 HttpOnly,被 XSS 偷走,反而比 Cookie 还不安全",
+    "以为上了 HTTPS 就安全了,不知道 HTTPS 只防传输层不防应用层",
+    "CSP 配置不当(允许 unsafe-inline),等于没防"
+  ],
+  "interviewQuestions": [
+    "什么是 XSS?有哪些类型?怎么防御?",
+    "什么是 CSRF?它和 XSS 有什么区别?怎么防御?",
+    "Cookie 的 SameSite 属性有几个值?分别能防什么攻击?",
+    "JWT 和 Session 各有什么优缺点?你怎么选?",
+    "为什么 JWT 要放在 HttpOnly Cookie 里?放 localStorage 有什么问题?",
+    "CSP 是怎么防 XSS 的?配置时有哪些坑?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

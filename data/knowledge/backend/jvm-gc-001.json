@@ -1,0 +1,33 @@
+{
+  "id": "backend-jvm-gc-001",
+  "title": "JVM 内存模型与垃圾回收",
+  "direction": "backend",
+  "topic": "JVM",
+  "tags": ["JVM", "Java", "GC", "内存"],
+  "keywords": ["jvm", "gc", "内存模型", "堆", "垃圾回收", "g1", "cms", "full gc", "oom"],
+  "summary": "Java 后端进阶知识点,要能讲清 JVM 内存分区、GC 算法、G1/CMS 区别,以及 OOM 排查思路。",
+  "keyPoints": [
+    "JVM 内存分区:堆 / 方法区(元空间) / 虚拟机栈 / 本地方法栈 / 程序计数器",
+    "堆分区:新生代(Eden + S0 + S1) / 老年代",
+    "对象晋升:Eden → Survivor → 老年代(默认 15 次 GC)",
+    "GC 算法:标记-清除 / 标记-复制 / 标记-整理",
+    "GC 类型:Minor GC(新生代) / Major GC(老年代) / Full GC(全堆)",
+    "CMS:老年代收集器,并发标记-清除,低延迟但有碎片",
+    "G1:分 Region,标记-整理 + 复制,可预测停顿",
+    "OOM 排查:jmap dump → MAT 分析 → 找大对象 / 内存泄漏"
+  ],
+  "commonPitfalls": [
+    "背不出 JVM 内存分区",
+    "讲不清对象什么时候进老年代",
+    "分不清 Minor GC / Major GC / Full GC",
+    "只会说'用 G1',讲不清 G1 和 CMS 的区别"
+  ],
+  "interviewQuestions": [
+    "JVM 内存分哪几个区?各自存什么?",
+    "对象什么时候会进入老年代?",
+    "G1 和 CMS 有什么区别?",
+    "线上 OOM 怎么排查?"
+  ],
+  "difficulty": "advanced",
+  "sourceType": "curated"
+}

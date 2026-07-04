@@ -1,0 +1,33 @@
+{
+  "id": "ai-application-multimodal-001",
+  "title": "多模态大模型:视觉理解与图文混合",
+  "direction": "ai-application",
+  "topic": "大模型应用",
+  "tags": ["多模态", "大模型", "视觉"],
+  "keywords": ["多模态", "视觉", "图文", "vlm", "gpt-4v", "qwen-vl", "ocr", "图像理解"],
+  "summary": "多模态是大模型应用前沿,要能讲清 VLM 工作原理、图文混合处理、OCR 替代方案和落地场景。",
+  "keyPoints": [
+    "VLM(Vision-Language Model):能理解图像+文本的模型,如 GPT-4V / Qwen-VL",
+    "图像编码:ViT / CLIP 把图像编码成向量,与大模型对齐",
+    "图文混合:图像 token + 文本 token 拼接输入,统一处理",
+    "OCR vs VLM:OCR 只提取文字,VLM 能理解图表/布局/语义",
+    "落地场景:文档问答 / 商品识别 / 医疗影像辅助 / 内容审核",
+    "Prompt 技巧:明确指定看哪里 / 多图对比 / 要求描述结构",
+    "局限性:细节识别差 / 数量统计弱 / 复杂表格解析不稳",
+    "工程化:图像预处理(裁剪/压缩) + 多次采样 + 后处理校验"
+  ],
+  "commonPitfalls": [
+    "把 VLM 当成万能 OCR,讲不清两者区别",
+    "不知道 VLM 的图像 token 限制,大图直接塞",
+    "讲不清 VLM 的工作原理(图像编码 + 文本对齐)",
+    "不设后处理,VLM 输出直接用,结果不稳定"
+  ],
+  "interviewQuestions": [
+    "VLM 是怎么工作的?和纯文本模型有什么区别?",
+    "VLM 和 OCR 各自适用什么场景?",
+    "多模态大模型有哪些局限性?",
+    "怎么做图文混合的 Prompt?"
+  ],
+  "difficulty": "advanced",
+  "sourceType": "curated"
+}

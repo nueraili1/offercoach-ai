@@ -1,0 +1,33 @@
+{
+  "id": "ai-application-prompt-engineering-001",
+  "title": "Prompt 工程与离线评估",
+  "direction": "ai-application",
+  "topic": "Prompt",
+  "tags": ["Prompt", "大模型应用", "评测"],
+  "keywords": ["prompt", "提示词", "few-shot", "chain of thought", "cot", "离线评估", "prompt 优化"],
+  "summary": "Prompt 工程是基础,要能讲清 few-shot/CoT 原理、Prompt 优化方法和离线评估流程,不只是会写 prompt。",
+  "keyPoints": [
+    "Zero-shot:不给示例,直接提问;Few-shot:给几个示例引导格式和风格",
+    "Chain of Thought(CoT):让模型逐步推理,提升复杂任务表现",
+    "Self-Consistency:多次采样取多数,降低随机性",
+    "Prompt 结构:角色 + 任务 + 约束 + 输出格式 + 示例",
+    "Prompt 优化:明确约束 / 拆解步骤 / 提供示例 / 指定输出格式",
+    "离线评估:构建评测集 → 跑 prompt → 人工/LLM 评分 → 迭代",
+    "Prompt 版本管理:不同版本对比效果,A/B 测试",
+    "常见陷阱:指令模糊 / 示例冲突 / 格式不稳定 / 上下文过长"
+  ],
+  "commonPitfalls": [
+    "只会写 prompt,不会评估效果",
+    "few-shot 给太多示例,上下文爆炸",
+    "讲不清 CoT 为什么有效",
+    "没有离线评测集,prompt 改动靠玄学"
+  ],
+  "interviewQuestions": [
+    "Few-shot 和 Zero-shot 有什么区别?",
+    "Chain of Thought 为什么能提升效果?",
+    "Prompt 怎么评估?离线评测怎么做?",
+    "Prompt 不稳定怎么优化?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

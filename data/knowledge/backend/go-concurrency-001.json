@@ -1,0 +1,33 @@
+{
+  "id": "backend-go-concurrency-001",
+  "title": "Go 并发模型:goroutine、channel 与 context",
+  "direction": "backend",
+  "topic": "并发",
+  "tags": ["Go", "goroutine", "channel", "并发"],
+  "keywords": ["goroutine", "channel", "context", "go", "gin", "gorm", "sync", "select", "并发"],
+  "summary": "Go 后端面试高频,要能讲清 goroutine 调度、channel 通信模型、context 控制链路,以及 Gin/Gorm 在 Go 服务里的角色。",
+  "keyPoints": [
+    "goroutine:轻量级线程,栈可动态增长,由 runtime 调度(MPG 模型)",
+    "channel:goroutine 间通信,'不要通过共享内存通信,而通过通信共享内存'",
+    "select:多路复用 channel,可处理超时 / default 非阻塞",
+    "context:链路控制,传递 cancel / timeout / value,Go 1.7 起标准做法",
+    "Gin:Go 主流 Web 框架,基于 httprouter,中间件链式",
+    "Gorm:Go ORM 库,支持链式调用、Hook、迁移",
+    "sync 包:Mutex / WaitGroup / Once,处理共享状态的同步原语",
+    "陷阱:goroutine 泄漏(没有 cancel 机制)、channel 死锁"
+  ],
+  "commonPitfalls": [
+    "讲不清 goroutine 和线程的区别",
+    "滥用共享变量,不用 channel / sync 保护",
+    "context 用法不熟,链路 cancel 传不下去",
+    "goroutine 启动后没回收机制,造成泄漏"
+  ],
+  "interviewQuestions": [
+    "goroutine 和线程有什么区别?调度模型是什么?",
+    "channel 是什么?有缓冲和无缓冲 channel 区别?",
+    "context 怎么用?为什么 Go 服务必须有 context?",
+    "Gin 框架的中间件是怎么实现的?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}

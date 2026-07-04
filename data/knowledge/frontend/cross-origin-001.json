@@ -1,0 +1,33 @@
+{
+  "id": "frontend-cross-origin-001",
+  "title": "跨域与浏览器安全策略",
+  "direction": "frontend",
+  "topic": "浏览器",
+  "tags": ["跨域", "浏览器", "安全"],
+  "keywords": ["跨域", "cors", "同源策略", "jsonp", "csrf", "xss", "cookie", "samesite"],
+  "summary": "前端安全必考,要能讲清同源策略、CORS、CSRF/XSS 攻防原理。",
+  "keyPoints": [
+    "同源策略:协议 + 域名 + 端口三者相同,限制 DOM 访问和 AJAX",
+    "CORS:跨域资源共享,服务端设置 Access-Control-Allow-Origin",
+    "CORS 预检:OPTIONS 请求,复杂请求(自定义 header / PUT/DELETE)先预检",
+    "JSONP:利用 <script> 不受同源策略限制,只支持 GET",
+    "XSS:跨站脚本,注入恶意脚本,防护:转义 + CSP",
+    "CSRF:跨站请求伪造,防护:Token + SameSite Cookie + Referer 校验",
+    "Cookie SameSite:Strict(完全禁) / Lax(顶层导航允许) / None(允许需 Secure)",
+    "代理跨域:开发用 Webpack/Vite proxy,生产用 Nginx 反向代理"
+  ],
+  "commonPitfalls": [
+    "讲不清同源策略的三要素",
+    "分不清 CORS 简单请求和预检请求",
+    "XSS 和 CSRF 防护方案搞混",
+    "不知道 SameSite Cookie 的作用"
+  ],
+  "interviewQuestions": [
+    "什么是同源策略?",
+    "CORS 的预检请求是什么时候触发的?",
+    "XSS 和 CSRF 有什么区别?怎么防护?",
+    "Cookie 的 SameSite 属性有什么用?"
+  ],
+  "difficulty": "high-frequency",
+  "sourceType": "curated"
+}
