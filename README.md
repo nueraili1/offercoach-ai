@@ -14,19 +14,17 @@ OfferCoach AI 不只是一个聊天问答工具，而是一套完整的求职训
 - `RAG 知识辅助`：把知识卡片、知识提示、复盘建议串起来
 - `复盘报告`：给出表现总结、短板分析、行动计划与下一步训练建议
 
-## 核心页面预览
+## 当前真实页面截图
 
-| 岗位解析工作台 | 模拟面试 |
-| --- | --- |
-| ![岗位解析工作台](design/previews/offercoach-preview-a-workbench.svg) | ![模拟面试](design/previews/offercoach-a-session.svg) |
+以下图片为当前项目本地运行后的真实页面截图，不是早期设计稿。
 
-| 题库练习 | 复盘报告 |
+| 首页工作台 | 岗位定制训练工作台 |
 | --- | --- |
-| ![题库练习](design/previews/offercoach-a-practice.svg) | ![复盘报告](design/previews/offercoach-a-review.svg) |
+| ![首页工作台](docs/screenshots/home-dashboard.png) | ![岗位定制训练工作台](docs/screenshots/job-target-workbench.png) |
 
-| 岗位专项问答 | 追问训练 |
+| 练习题库 | 模拟面试场景选择 |
 | --- | --- |
-| ![岗位专项](design/previews/offercoach-a-job-target.svg) | ![追问训练](design/previews/offercoach-a-followup.svg) |
+| ![练习题库](docs/screenshots/practice-library.png) | ![模拟面试场景选择](docs/screenshots/interview-scenarios.png) |
 
 ## 产品亮点
 
@@ -181,4 +179,3 @@ design/previews/        页面预览图
 - 本项目当前重点是“训练闭环体验”和“可演示性”
 - 部分能力使用本地 mock / fallback 保证流程稳定
 - 语音能力依赖浏览器麦克风权限与对应云服务配置
-
