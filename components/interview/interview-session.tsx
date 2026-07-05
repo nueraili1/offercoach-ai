@@ -417,16 +417,18 @@ export function InterviewSessionView({ sessionId }: { sessionId: string }) {
   }
 
   const eyebrow = fromJobTarget ? `${scenarioName} / 岗位模拟` : scenarioName;
+  const showJobTargetHint = fromJobTarget && jobContext;
 
   return (
     <div className="interview-layout interview-session-layout">
       <PageHeader eyebrow={eyebrow} title="" action={<span className="tag">{statusLabel}</span>} />
 
-      {fromJobTarget && jobContext ? (
+      {showJobTargetHint ? (
         <div className="mock-hint mock-hint-job-target">
           <Lightning size={16} />
           <span>
             本轮问题已按目标岗位动态生成 · {jobContext.roleTitle} · {jobContext.company}
+            {questionId ? " · 已按你刚查看的专项题继续追问" : ""}
           </span>
           {/* 多语言能力 v1:有主语言就显示轻量 badge */}
           {jobContext.primaryLanguage && jobContext.primaryLanguage !== "generic" ? (
@@ -445,11 +447,7 @@ export function InterviewSessionView({ sessionId }: { sessionId: string }) {
         </div>
       ) : null}
 
-      {fromJobTarget && retrievedDocs.length > 0 ? (
-        <RagKnowledgePanel docs={retrievedDocs} variant="interview" />
-      ) : null}
-
-      {questionId ? (
+      {questionId && !showJobTargetHint ? (
         <div className="mock-hint">
           <Lightning size={16} />
           <span>已根据你刚查看的题目进入岗位模拟,本轮会围绕该考点继续追问。</span>
@@ -555,7 +553,14 @@ export function InterviewSessionView({ sessionId }: { sessionId: string }) {
             </button>
             <button
               className="btn btn-ghost"
-              onClick={() => router.push(`/interview/followup/${sessionId}?scenario=${scenario}`)}
+              onClick={() => {
+                const params = new URLSearchParams();
+                params.set("scenario", scenario);
+                if (fromJobTarget) {
+                  params.set("from", "job-target");
+                }
+                router.push(`/interview/followup/${sessionId}?${params.toString()}`);
+              }}
             >
               <Fire size={18} />
               进入压力追问
@@ -563,6 +568,10 @@ export function InterviewSessionView({ sessionId }: { sessionId: string }) {
           </div>
         </SectionCard>
       </div>
+
+      {fromJobTarget && retrievedDocs.length > 0 ? (
+        <RagKnowledgePanel docs={retrievedDocs} variant="interview" />
+      ) : null}
     </div>
   );
 }

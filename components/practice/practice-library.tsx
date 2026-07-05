@@ -110,7 +110,10 @@ export function PracticeLibrary() {
     }
 
     let baseList: PracticeQuestion[];
-    if (filter === "all") {
+    if (filter === "all" && languageFilter !== "all") {
+      baseList = filterByLanguage(questions, languageFilter);
+      return { filtered: baseList, focusFallback: false };
+    } else if (filter === "all") {
       // 今日 10 题:传入推荐上下文按 role + primaryLanguage 倾斜
       baseList = buildTodayQuestions(questions, 10, recommendationContext);
     } else if (filter === "高频") {
@@ -129,6 +132,8 @@ export function PracticeLibrary() {
   }, [filter, focusTags, questions, favoriteIds, wrongIds, languageFilter, recommendationContext]);
 
   const activeFocus = focusTags.length > 0;
+  const isLanguageLibraryMode = !activeFocus && filter === "all" && languageFilter !== "all";
+  const activeLanguageLabel = languageFilter === "all" ? "不限" : languageLabel(languageFilter);
 
   // 题库推荐按主语言倾斜 v1:轻量 UI 提示,只在有推荐上下文时显示
   const recommendationHint = useMemo(() => {
@@ -152,7 +157,7 @@ export function PracticeLibrary() {
         subtitle={activeFocus ? `按复盘弱项筛选：${focusTags.join("、")}` : "按面试目标整理题目。"}
       />
 
-      {recommendationHint ? (
+      {recommendationHint && !isLanguageLibraryMode ? (
         <p
           className="section-meta"
           style={{ fontSize: "0.78rem", color: "var(--muted, #6b7280)", marginBottom: 4 }}
@@ -228,6 +233,11 @@ export function PracticeLibrary() {
               </button>
             ))}
           </div>
+          {isLanguageLibraryMode ? (
+            <p className="section-meta" style={{ marginTop: 10 }}>
+              已切到 {activeLanguageLabel} 全部题目，不再只看今日 10 题。
+            </p>
+          ) : null}
         </SectionCard>
       )}
 
@@ -246,7 +256,9 @@ export function PracticeLibrary() {
         <SectionCard
           title="题目"
           description={
-            filter === "favorite"
+            isLanguageLibraryMode
+              ? `当前是 ${activeLanguageLabel} 语言题库，共 ${filtered.length} 道题。`
+              : filter === "favorite"
               ? favoriteIds.length === 0
                 ? "还没有收藏题，看到想反复练的题先收藏起来。"
                 : `共 ${filtered.length} 道收藏题。`

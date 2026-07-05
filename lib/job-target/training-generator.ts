@@ -343,6 +343,85 @@ function buildLanguageBiasedTags(
   );
 }
 
+const OPENING_TOPIC_PROJECT_HINTS = [
+  "项目",
+  "落地",
+  "模块",
+  "业务",
+  "场景",
+  "方案",
+  "接口",
+  "服务",
+  "实战",
+  "负责",
+  "设计",
+  "排查",
+  "优化",
+  "监控",
+  "链路",
+  "部署",
+  "架构",
+  "工程",
+];
+
+const OPENING_TOPIC_FOUNDATION_HINTS = [
+  "JVM",
+  "GC",
+  "事务",
+  "锁",
+  "线程",
+  "操作系统",
+  "网络",
+  "TCP",
+  "HTTP",
+  "索引",
+  "编译原理",
+  "内存模型",
+  "数据结构",
+  "算法",
+  "死锁",
+  "进程",
+];
+
+function scoreOpeningTopic(topic: string): number {
+  let score = 0;
+
+  for (const hint of OPENING_TOPIC_PROJECT_HINTS) {
+    if (topic.includes(hint)) {
+      score += 3;
+    }
+  }
+
+  for (const hint of OPENING_TOPIC_FOUNDATION_HINTS) {
+    if (topic.includes(hint)) {
+      score -= 3;
+    }
+  }
+
+  if (topic.includes("如何") || topic.includes("怎么")) {
+    score += 1;
+  }
+
+  return score;
+}
+
+function buildPreferredOpeningTopics(parsed: JobTargetParseResult): string[] {
+  const pool = Array.from(
+    new Set([...parsed.practiceTopics, ...parsed.focusAreas].map((item) => item.trim()).filter(Boolean)),
+  );
+
+  return pool
+    .map((topic, index) => ({ topic, index, score: scoreOpeningTopic(topic) }))
+    .sort((a, b) => {
+      if (b.score !== a.score) {
+        return b.score - a.score;
+      }
+      return a.index - b.index;
+    })
+    .slice(0, 3)
+    .map((item) => item.topic);
+}
+
 export interface GenerateQuestionPackOptions {
   /** RAG v1:从知识库检索到的文档,每道题会循环对应一条文档,
    *  把 keyPoints 注入 expectedAnswerPoints、commonPitfalls 注入 whyThisWillBeAsked、
@@ -450,7 +529,7 @@ export function buildInterviewContext(
       ? parsed.suggestedScenarios[0]
       : "general-interview";
 
-  const preferredOpeningTopics = parsed.practiceTopics.length > 0 ? parsed.practiceTopics.slice(0, 3) : parsed.focusAreas.slice(0, 3);
+  const preferredOpeningTopics = buildPreferredOpeningTopics(parsed);
 
   const expectedDepth = resolveExpectedDepth(parsed);
 

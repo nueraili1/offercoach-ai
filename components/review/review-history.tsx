@@ -35,7 +35,10 @@ export function ReviewHistoryView() {
   }, []);
 
   const mergedHistory = useMemo(
-    () => mergeReviewHistory(mockHistory, cachedReviews),
+    () =>
+      cachedReviews.length > 0
+        ? mergeReviewHistory([], cachedReviews)
+        : mockHistory,
     [mockHistory, cachedReviews],
   );
   const averageScore = useMemo(() => computeAverageScore(mergedHistory), [mergedHistory]);

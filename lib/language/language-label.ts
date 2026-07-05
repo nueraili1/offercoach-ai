@@ -58,7 +58,5 @@ export const PRACTICE_LANGUAGE_FILTER_OPTIONS: { value: "all" | ProgrammingLangu
   { value: "java", label: LANGUAGE_OPTION.java },
   { value: "python", label: LANGUAGE_OPTION.python },
   { value: "go", label: LANGUAGE_OPTION.go },
-  { value: "typescript", label: LANGUAGE_OPTION.typescript },
-  { value: "javascript", label: LANGUAGE_OPTION.javascript },
   { value: "cpp", label: LANGUAGE_OPTION.cpp },
 ];

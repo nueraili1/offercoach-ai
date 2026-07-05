@@ -52,9 +52,12 @@ export function QuickStartPanel({ latestReview }: { latestReview?: ReviewHistory
         </button>
         <Link className="btn btn-secondary" href="/job-target">
           <Briefcase size={18} />
-          岗位导入
+          岗位导入 / JD分析
         </Link>
       </div>
+      <p className="section-meta" style={{ marginTop: 10 }}>
+        建议先导入 JD，再开始专项模拟，系统会按岗位方向和主语言定制题目。
+      </p>
       <div className="button-row" style={{ marginTop: 12 }}>
         <Link className="btn btn-ghost" href="/practice">
           <ChatTeardropText size={18} />

@@ -14,7 +14,6 @@ import { useEffect, useRef, useState } from "react";
 
 import { appendTranscript } from "@/lib/voice/text-append";
 import {
-  IDLE_HINT,
   PAUSED_HINT,
   PROCESSING_HINT,
   RECORDING_HINT,
@@ -876,7 +875,6 @@ export function VoiceAnswerBox({
             <Microphone size={16} />
             开始录音
           </button>
-          <span className="voice-idle-hint">{IDLE_HINT}</span>
         </div>
       )}
 

@@ -52,7 +52,10 @@ export function AppShell({ children }: { children: ReactNode }) {
           Promise.resolve(listCachedReviews() as ReviewReport[]),
         ]);
         if (cancelled) return;
-        const merged: ReviewHistoryEntry[] = mergeReviewHistory(mockHistory, cachedReviews);
+        const merged: ReviewHistoryEntry[] =
+          cachedReviews.length > 0
+            ? mergeReviewHistory([], cachedReviews)
+            : mockHistory;
         setTotalCount(merged.length);
         setLatestScore(merged[0] ? String(merged[0].score) : "--");
       } catch {

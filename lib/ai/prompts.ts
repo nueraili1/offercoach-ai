@@ -265,6 +265,14 @@ ${jobContext}
     ? `\n\n用户刚看完一道岗位专项题,首题要围绕该题继续追问:\n${ctx.seedQuestionText}`
     : "";
 
+  const openingStrategyLine = ctx.seedQuestionText
+    ? "- 首题必须围绕用户刚看的这道专项题继续追问,不要突然切到别的话题"
+    : "- 如果是实习/校招岗位,第一题优先从项目经历、负责模块、技术落地或业务场景切入";
+
+  const avoidHardFoundationLine = ctx.seedQuestionText
+    ? ""
+    : "- 不要一上来直接问 JVM、GC、线程、事务、操作系统 这类高压基础题,除非岗位上下文只剩这些话题";
+
   return `请基于以下岗位信息生成面试的第一个问题。
 
 岗位:${ctx.roleTitle}${ctx.company ? ` · ${ctx.company}` : ""}
@@ -275,6 +283,9 @@ ${ctx.contextSummary ? `\n上下文摘要:${ctx.contextSummary}` : ""}${seedLine
 
 要求:
 - 第一个问题结合岗位方向,从 ${ctx.preferredOpeningTopics[0] ?? "项目或基础"} 切入
+- 问法像真实面试开场,可以让候选人先讲项目、负责模块或某个落地点
+${openingStrategyLine}
+${avoidHardFoundationLine}
 - 问题要自然,像真实面试开场
 - 只输出问题文本,不要加任何前缀或解释
 

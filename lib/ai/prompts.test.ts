@@ -86,6 +86,12 @@ describe("buildFirstQuestionPrompt", () => {
     expect(prompt).toContain("后端开发实习生");
   });
 
+  it("没有 seedQuestionText 时,首题 prompt 明确要求先从项目开场并避开高压基础题", () => {
+    const prompt = buildFirstQuestionPrompt("backend-intern", baseContext);
+    expect(prompt).toContain("第一题优先从项目经历、负责模块、技术落地或业务场景切入");
+    expect(prompt).toContain("不要一上来直接问 JVM、GC、线程、事务、操作系统");
+  });
+
   it("传入 seedQuestionText 时,首题围绕该题继续追问", () => {
     const ctx: JobTargetInterviewContext = {
       ...baseContext,
@@ -93,6 +99,7 @@ describe("buildFirstQuestionPrompt", () => {
     };
     const prompt = buildFirstQuestionPrompt("backend-intern", ctx);
     expect(prompt).toContain("Redis 缓存怎么落地");
+    expect(prompt).toContain("首题必须围绕用户刚看的这道专项题继续追问");
   });
 });
 

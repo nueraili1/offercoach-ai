@@ -171,6 +171,10 @@ export function JobTargetPressure() {
             <ArrowLeft size={18} />
             返回岗位分析
           </Link>
+          <Link href="/interview/session/job-target" className="btn btn-ghost">
+            <ArrowLeft size={18} />
+            返回定制模拟
+          </Link>
         </div>
       </div>
     );
@@ -204,6 +208,10 @@ export function JobTargetPressure() {
           <Link href="/job-target" className="btn btn-ghost">
             <ArrowLeft size={18} />
             返回岗位分析
+          </Link>
+          <Link href="/interview/session/job-target" className="btn btn-ghost">
+            <ArrowLeft size={18} />
+            返回定制模拟
           </Link>
         </div>
       </section>

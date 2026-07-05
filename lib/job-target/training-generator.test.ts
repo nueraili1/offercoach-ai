@@ -193,6 +193,18 @@ describe("buildInterviewContext", () => {
     expect(ctx.preferredOpeningTopics.length).toBeGreaterThan(0);
   });
 
+  it("preferredOpeningTopics 会优先把项目落地类话题放到开场前面", () => {
+    const ctx = buildInterviewContext(
+      makeJD({
+        practiceTopics: ["JVM 原理", "事务隔离级别"],
+        focusAreas: ["项目深度", "模块设计", "线上排查"],
+      }),
+    );
+    expect(ctx.preferredOpeningTopics[0]).toMatch(/项目深度|模块设计|线上排查/);
+    expect(ctx.preferredOpeningTopics).toContain("模块设计");
+    expect(ctx.preferredOpeningTopics).not.toContain("JVM 原理");
+  });
+
   it("scenarioId 基于 suggestedScenarios 第一个", () => {
     const ctx = buildInterviewContext(
       makeJD({ suggestedScenarios: ["ai-application" as ScenarioId] }),

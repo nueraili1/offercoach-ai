@@ -1,6 +1,7 @@
 "use client";
 
-import { ArrowClockwise, Fire, TrendUp, WarningCircle } from "@phosphor-icons/react";
+import { ArrowClockwise, ArrowLeft, Fire, TrendUp, WarningCircle } from "@phosphor-icons/react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { FormEvent, useEffect, useMemo, useState } from "react";
 
@@ -22,10 +23,12 @@ const scenarioNameMap: Record<ScenarioId, string> = {
 export function FollowupTrainer({ sessionId }: { sessionId: string }) {
   const searchParams = useSearchParams();
   const scenario = (searchParams.get("scenario") as ScenarioId | null) ?? "general-interview";
+  const fromJobTarget = searchParams.get("from") === "job-target";
   const scenarioName = useMemo(() => scenarioNameMap[scenario], [scenario]);
 
   const [messages, setMessages] = useState<InterviewMessage[]>([]);
   const [answer, setAnswer] = useState("");
+  const [hasPreviousAnswer, setHasPreviousAnswer] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<{
@@ -42,6 +45,7 @@ export function FollowupTrainer({ sessionId }: { sessionId: string }) {
     setMessages(cachedMessages);
 
     const lastUserAnswer = [...cachedMessages].reverse().find((message) => message.role === "user");
+    setHasPreviousAnswer(Boolean(lastUserAnswer?.content?.trim()));
     setAnswer(lastUserAnswer?.content ?? "");
   }, [sessionId]);
 
@@ -105,6 +109,39 @@ export function FollowupTrainer({ sessionId }: { sessionId: string }) {
     }
   }
 
+  const backToSessionHref = `/interview/session/${sessionId}?scenario=${encodeURIComponent(scenario)}`;
+  const backToJobTargetHref = "/interview/session/job-target";
+
+  if (!hasPreviousAnswer) {
+    return (
+      <div className="followup-layout">
+        <PageHeader
+          eyebrow={`${scenarioName} / 压力追问`}
+          title="深挖模式"
+          subtitle="先完成一轮回答，再进入基于上一轮内容的追问。"
+        />
+
+        <div className="empty-state section-card">
+          <WarningCircle size={28} color="#d56a5f" />
+          <h3>还没有上一轮回答</h3>
+          <p>压力追问需要基于你刚刚的回答继续深挖，先回到模拟页答一轮，再回来追问会更自然。</p>
+          <div className="button-row" style={{ justifyContent: "center", marginTop: 14 }}>
+            <Link href={backToSessionHref} className="btn btn-primary">
+              <ArrowLeft size={18} />
+              返回上一轮模拟
+            </Link>
+            {fromJobTarget ? (
+              <Link href={backToJobTargetHref} className="btn btn-ghost">
+                <ArrowLeft size={18} />
+                返回定制模拟页
+              </Link>
+            ) : null}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="followup-layout">
       <PageHeader
@@ -121,6 +158,18 @@ export function FollowupTrainer({ sessionId }: { sessionId: string }) {
 
       <SectionCard title="上一轮回答" description="本轮追问基于这段内容。">
         <p className="section-meta">{answer || "先提交一轮回答，再生成追问。"}</p>
+        <div className="button-row" style={{ marginTop: 12 }}>
+          <Link href={backToSessionHref} className="btn btn-ghost">
+            <ArrowLeft size={18} />
+            返回上一轮模拟
+          </Link>
+          {fromJobTarget ? (
+            <Link href={backToJobTargetHref} className="btn btn-ghost">
+              <ArrowLeft size={18} />
+              返回定制模拟页
+            </Link>
+          ) : null}
+        </div>
       </SectionCard>
 
       <SectionCard title="补充回答" description="补充背景、数据和判断。">

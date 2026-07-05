@@ -60,7 +60,10 @@ export function HomeDashboard() {
   }, []);
 
   const mergedReviews = useMemo(
-    () => mergeReviewHistory(mockReviews, cachedReviews),
+    () =>
+      cachedReviews.length > 0
+        ? mergeReviewHistory([], cachedReviews)
+        : mockReviews,
     [mockReviews, cachedReviews],
   );
   const latestReview = mergedReviews[0];
@@ -118,7 +121,7 @@ export function HomeDashboard() {
           </div>
         </SectionCard>
 
-        <SectionCard title="今天可做" description="从面试、岗位和题库里选一个入口。">
+        <SectionCard title="今天可做" description="建议先导入 JD，再开始专项模拟或针对性练题。">
           <div className="metric-grid">
             <Link href="/practice" className="metric">
               <span className="metric-label">题库</span>
@@ -126,7 +129,7 @@ export function HomeDashboard() {
             </Link>
             <Link href="/job-target" className="metric">
               <span className="metric-label">岗位</span>
-              <div className="metric-value">导入 JD</div>
+              <div className="metric-value">导入 JD 分析</div>
             </Link>
           </div>
         </SectionCard>

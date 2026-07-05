@@ -92,7 +92,7 @@ export function JobTargetActionbar({
         </Link>
         <Link href="/interview/followup/pressure" className="btn btn-ghost actionbar-secondary">
           <Fire size={16} />
-          进入压力追问
+          项目深挖模式
         </Link>
       </div>
     </section>
